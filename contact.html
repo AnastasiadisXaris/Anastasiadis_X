@@ -1,19 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="el">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYX9B5NM4D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-FYX9B5NM4D');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Αναστασιάδης - Επικοινωνία</title>
-    <link rel="icon" type="image/x-icon" href="./photos/anastasiadis-fav.ico">
+    <link rel="icon" type="image/x-icon" href="./photos/Anastasiadis-logo.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
@@ -22,26 +13,29 @@
 </head>
 <body>
     <header>
-        <!-- Social Bar πάνω δεξιά -->
+    <!-- Social Bar πάνω δεξιά + LANGUAGE -->
     <div class="topbar-social">
-        <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <span class="lang-switch">
+            <a href="contact.html" aria-current="true" title="Ελληνικά">
+                <img src="./photos/gr.svg" alt="Ελληνικά" width="30" height="20">
+            </a>
+            <a href="contact-en.html" hreflang="en" title="Switch to English">
+                <img src="./photos/gb.svg" alt="English" width="30" height="20">
+            </a>
+        </span>
+            <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
     </div>
-<!-- LANGUAGE -->
-<li class="nav-item ms-lg-2">
-    <a class="nav-link"
-       href="contact-en.html"
-       title="Switch to English">
-        GB || GR
-    </a>
+
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <div class="d-flex align-items-center">
-                    <img src="./photos/Anastasiadis-logo.jpg" alt="Logo" class="dark-mode-icon me-2" style="height: 40px;">
+                    <a class="brand" href="./index.html" title="Προσωπικό portfolio">
+                <img src="./photos/Anastasiadis_logo.png" alt="Logo" class="dark-mode-icon me-2" style="height: 40px; border-radius: 6px;">
                     <a class="navbar-brand mb-0" href="index.html">Αναστασιάδης Θεοχάρης <br><h6>|PHD Candidate | Data Scientist|</h6></a>
                 </div>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -63,7 +57,8 @@
                                 <li><a class="dropdown-item" href="Web-Development.html"><i class="fa fa-earth"></i> Web Development</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lessons.html"><i class="fa fa-chalkboard-teacher"></i> Μαθήματα</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
                         <li class="nav-item"><a class="nav-link" href="blog.html"><i class="fa fa-blog"></i>  Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa fa-envelope"></i>  Επικοινωνία</a></li>
                         <li class="nav-item">
@@ -79,8 +74,8 @@
 <main>
 
     <!-- =========================================================
-         HERO
-         ========================================================= -->
+        HERO
+    ========================================================= -->
 
     <section class="portfolio-hero">
 
@@ -91,21 +86,19 @@
                 <div class="col-lg-8 mx-auto text-center">
 
                     <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
-                        Contact · Collaboration · Research
+                        Επικοινωνία · Μαθήματα · Συνεεργασία
                     </span>
 
                     <h1 class="display-4 fw-bold mb-4">
-                        Let's Connect
+                    Επικοινωνία
                     </h1>
 
                     <p class="lead mb-4">
-                        Επικοινωνία · Συνεργασίες · Έρευνα · Εκπαίδευση
+                        Μαθήματα · Συνεργασίες · Έρευνα · Εκπαίδευση
                     </p>
 
                     <p class="hero-description mx-auto">
-                        Θα χαρώ να επικοινωνήσετε μαζί μου για ερευνητικές
-                        συνεργασίες, εκπαιδευτικά projects, τεχνολογικές
-                        εφαρμογές ή επαγγελματικές προτάσεις.
+                        Θα χαρώ να επικοινωνήσετε μαζί μου για μαθήματα Πληροφορικής σε μαθητές Γυμνασίου και Λυκείου, ερευνητικές συνεργασίες, εκπαιδευτικά projects, τεχνολογικές εφαρμογές ή επαγγελματικές προτάσεις.
                     </p>
 
                 </div>
@@ -119,8 +112,8 @@
 
 
     <!-- =========================================================
-         CONTACT OPTIONS
-         ========================================================= -->
+        CONTACT OPTIONS
+        ========================================================= -->
 
     <section class="portfolio-section">
 
@@ -164,12 +157,11 @@
                         </h3>
 
                         <p>
-                            Για επαγγελματική επικοινωνία, συνεργασίες,
-                            εκπαιδευτικά projects και ερευνητικές προτάσεις.
+                            Για μαθήματα Πληροφορικής, επαγγελματική επικοινωνία, συνεργασίες, εκπαιδευτικά projects και ερευνητικές προτάσεις.
                         </p>
 
                         <a href="mailto:theoxarisanastasiadis9@gmail.com"
-                           class="btn btn-outline-primary">
+                            class="btn btn-outline-primary">
 
                             <i class="fas fa-paper-plane me-2"></i>
                             Send Email
@@ -204,9 +196,9 @@
                         </p>
 
                         <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn btn-outline-primary">
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline-primary">
 
                             <i class="fab fa-linkedin-in me-2"></i>
                             View LinkedIn
@@ -241,9 +233,9 @@
                         </p>
 
                         <a href="https://www.researchgate.net/profile/Theoxaris-Anastasiadis"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn btn-outline-primary">
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline-primary">
 
                             <i class="fas fa-external-link-alt me-2"></i>
                             Research Profile
@@ -263,192 +255,137 @@
 
 
 
-    <!-- =========================================================
-         CONTACT INFORMATION + MESSAGE
-         ========================================================= -->
+<!-- ========================================================= 
+            CONTACT INFORMATION +MESSAGE
+========================================================== -->
 
     <section class="portfolio-section bg-light">
-
         <div class="container">
-
             <div class="row g-5 align-items-start">
 
-
                 <!-- CONTACT INFORMATION -->
-
                 <div class="col-lg-5">
-
                     <span class="badge bg-success rounded-pill px-3 py-2 mb-3">
                         Contact Information
                     </span>
-
                     <h2 class="section-title">
                         Επικοινωνήστε μαζί μου
                     </h2>
-
                     <p class="mb-4">
-                        Είμαι διαθέσιμος για συζητήσεις και συνεργασίες
-                        που συνδέουν την έρευνα, την τεχνολογία,
-                        την εκπαίδευση και τα δεδομένα.
+                        Είμαι διαθέσιμος για μαθήματα Πληροφορικής σε μαθητές Γυμνασίου και Λυκείου (με προετοιμασία για τις Πανελλήνιες), καθώς και για συζητήσεις και συνεργασίες που συνδέουν την έρευνα, την τεχνολογία, την εκπαίδευση και τα δεδομένα.
                     </p>
 
-
                     <div class="portfolio-card mb-3">
-
                         <div class="d-flex align-items-start">
-
                             <div class="portfolio-icon me-3">
-
                                 <i class="fas fa-envelope"></i>
-
                             </div>
 
                             <div>
-
                                 <h5>
                                     Email
                                 </h5>
-
                                 <p class="mb-0">
                                     theoxarisanastasiadis9@gmail.com
                                 </p>
-
                             </div>
-
                         </div>
-
                     </div>
 
-
                     <div class="portfolio-card mb-3">
-
                         <div class="d-flex align-items-start">
-
                             <div class="portfolio-icon me-3">
-
                                 <i class="fas fa-map-marker-alt"></i>
-
                             </div>
 
                             <div>
-
                                 <h5>
                                     Location
                                 </h5>
-
                                 <p class="mb-0">
                                     Κατερίνη - Πιερία, Ελλάδα
                                 </p>
-
                             </div>
-
                         </div>
-
                     </div>
 
-
                     <div class="portfolio-card">
-
                         <div class="d-flex align-items-start">
-
                             <div class="portfolio-icon me-3">
-
                                 <i class="fas fa-phone"></i>
-
                             </div>
-
                             <div>
-
                                 <h5>
                                     Phone
                                 </h5>
-
                                 <p class="mb-0">
-                                    +30 6949612978
+                                    <a href="tel:+306949612978" class="text-decoration-none">+30 6949612978</a>
                                 </p>
-
                             </div>
-
                         </div>
-
                     </div>
-
-
                 </div>
 
 
 
-                <!-- MESSAGE FORM -->
+<!-- MESSAGE FORM -->
 
-                <div class="col-lg-7">
+        <div class="col-lg-7">
+            <div class="portfolio-card">
+                <h3 class="mb-4">
+                    <i class="fas fa-paper-plane me-2"></i>
+                        Στείλτε μου ένα μήνυμα
+                    </h3>
+                        <p class="small text-muted mb-4">Για μάθημα, αναφέρετε την τάξη του μαθητή και το μάθημα που σας ενδιαφέρει. Παρακαλώ μην συμπεριλαμβάνετε άλλα προσωπικά δεδομένα του ανηλίκου. Δείτε την <a href="privacy.html">Πολιτική Απορρήτου</a>.</p>
 
-                    <div class="portfolio-card">
-
-                        <h3 class="mb-4">
-                            <i class="fas fa-paper-plane me-2"></i>
-                            Στείλτε μου ένα μήνυμα
-                        </h3>
-
-
-                        <!--
-                        Για πραγματική αποστολή μηνυμάτων,
-                        σύνδεσε τη φόρμα με Formspree,
-                        FormSubmit ή backend endpoint.
-                        -->
-
-                        <form action="https://formspree.io/f/YOUR_FORM_ID"
-                              method="POST">
-
+                        <form action="https://formspree.io/f/xyewovkv"
+                            method="POST">
                             <div class="row g-3">
 
-
                                 <div class="col-md-6">
-
                                     <label for="name"
-                                           class="form-label">
+                                        class="form-label">
                                         Όνομα
                                     </label>
 
                                     <input type="text"
-                                           class="form-control"
-                                           id="name"
-                                           name="name"
-                                           placeholder="Το όνομά σας"
-                                           required>
-
+                                            class="form-control"
+                                            id="name"
+                                            name="name"
+                                            placeholder="Το όνομά σας"
+                                            required>
                                 </div>
 
 
                                 <div class="col-md-6">
 
                                     <label for="email"
-                                           class="form-label">
+                                            class="form-label">
                                         Email
                                     </label>
 
                                     <input type="email"
-                                           class="form-control"
-                                           id="email"
-                                           name="email"
-                                           placeholder="Το email σας"
-                                           required>
-
+                                            class="form-control"
+                                            id="email"
+                                            name="email"
+                                            placeholder="Το email σας"
+                                            required>
                                 </div>
 
 
                                 <div class="col-12">
 
                                     <label for="subject"
-                                           class="form-label">
+                                        class="form-label">
                                         Θέμα
                                     </label>
 
                                     <input type="text"
-                                           class="form-control"
-                                           id="subject"
-                                           name="subject"
-                                           placeholder="Θέμα επικοινωνίας"
-                                           required>
+                                        class="form-control"
+                                        id="subject"
+                                        name="subject"
+                                        placeholder="Θέμα επικοινωνίας"
+                                        required>
 
                                 </div>
 
@@ -456,16 +393,16 @@
                                 <div class="col-12">
 
                                     <label for="message"
-                                           class="form-label">
+                                        class="form-label">
                                         Μήνυμα
                                     </label>
 
                                     <textarea class="form-control"
-                                              id="message"
-                                              name="message"
-                                              rows="6"
-                                              placeholder="Γράψτε το μήνυμά σας..."
-                                              required></textarea>
+                                            id="message"
+                                            name="message"
+                                            rows="6"
+                                            placeholder="Γράψτε το μήνυμά σας..."
+                                            required></textarea>
 
                                 </div>
 
@@ -499,9 +436,9 @@
 
 
 
-    <!-- =========================================================
-         COLLABORATION AREAS
-         ========================================================= -->
+<!-- =========================================================
+        COLLABORATION AREAS
+========================================================= -->
 
     <section class="portfolio-section">
 
@@ -510,11 +447,11 @@
             <div class="text-center mb-5">
 
                 <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3">
-                    Collaboration
+                    Συνεργασία
                 </span>
 
                 <h2 class="section-title">
-                    Areas of Interest
+                    Τομείς Ενδιαφέροντος
                 </h2>
 
                 <p class="section-subtitle mx-auto">
@@ -541,9 +478,9 @@
                         </h3>
 
                         <p>
-                            Data Science, Marketing Analytics,
-                            Machine Learning, Consumer Analytics,
-                            Preference Modeling και Decision Making.
+                            Επιστήμη των Δεδομένων, Ανάλυση Μάρκετινγκ,
+                            Μηχανική Μάθηση, Ανάλυση Καταναλωτών,
+                            Μοντέλοποίηση Προτιμήσεων και Λήψη Αποφάσεων.
                         </p>
 
                     </div>
@@ -560,12 +497,12 @@
                         </div>
 
                         <h3>
-                            Technology
+                            Τεχνολογία
                         </h3>
 
                         <p>
-                            Python, AI, Machine Learning, Data Science,
-                            Web Development και data-driven applications.
+                            Python, Τεχνητή Νοημοσύνη, Μηχανική Μάθηση, Επιστήμη των Δεδομένων,
+                            Web Development και data-driven εφαρμογές.
                         </p>
 
                     </div>
@@ -582,13 +519,11 @@
                         </div>
 
                         <h3>
-                            Education
+                            Εκπαίδευση
                         </h3>
 
                         <p>
-                            Εκπαίδευση ενηλίκων, προγραμματισμός,
-                            τεχνητή νοημοσύνη, ψηφιακές τεχνολογίες
-                            και εκπαιδευτικές εφαρμογές.
+                            Μαθήματα Πληροφορικής σε μαθητές Γυμνασίου και Λυκείου, εκπαίδευση ενηλίκων, προγραμματισμός, τεχνητή νοημοσύνη, ψηφιακές τεχνολογίες και εκπαιδευτικές εφαρμογές.
                         </p>
 
                     </div>
@@ -604,11 +539,9 @@
 
 
 
-    <!-- =========================================================
-         NEWSLETTER
-         ========================================================= -->
+<!-- ==================================================== NEWSLETTER ====================================================== -->
 
-    <section class="portfolio-section bg-light">
+<section class="portfolio-section bg-light">
 
         <div class="container">
 
@@ -632,19 +565,18 @@
 
 
                 <form action="https://anastasiadisxaristechnology.us12.list-manage.com/subscribe/post?u=2eaf8adc1a0f285673787b957&amp;id=0a4305bfea&amp;f_id=00f566e9f0"
-                      method="post"
-                      target="_blank"
-                      class="row g-2 justify-content-center mt-4">
+                        method="post"
+                        target="_blank"
+                        class="row g-2 justify-content-center mt-4">
 
                     <div class="col-md-6">
 
                         <input type="email"
-                               name="EMAIL"
-                               class="form-control form-control-lg"
-                               placeholder="Το email σας"
-                               aria-label="Email"
-                               required>
-
+                            name="EMAIL"
+                            class="form-control form-control-lg"
+                            placeholder="Το email σας"
+                            aria-label="Email"
+                            required>
                     </div>
 
                     <div class="col-md-auto">
@@ -652,33 +584,24 @@
                         <button type="submit"
                                 class="btn btn-info btn-lg">
 
-                            <i class="fas fa-envelope me-2"></i>
-                            Εγγραφή
-
+                            <i class="fas fa-envelope me-2"></i>Εγγραφή
                         </button>
-
                     </div>
-
                 </form>
-
             </div>
-
         </div>
-
-    </section>
-
+</section>
 
 
-    <!-- =========================================================
-         FINAL CTA
-         ========================================================= -->
+
+<!-- ============================================ FINAL CTA ========================================================= -->
 
     <section class="portfolio-section">
 
         <div class="container text-center">
 
             <h2 class="section-title">
-                Research · Technology · Education
+                Έρευνα · Τεχνολογία · Εκπαίδευση · Συνεργασία
             </h2>
 
             <p class="section-subtitle mx-auto mb-4">
@@ -691,15 +614,12 @@
 
 
             <a href="mailto:theoxarisanastasiadis9@gmail.com"
-               class="btn btn-primary btn-lg">
+                class="btn btn-primary btn-lg">
 
                 <i class="fas fa-paper-plane me-2"></i>
-                Start a Conversation
-
+                Ξεκινήστε μια Συζήτηση
             </a>
-
         </div>
-
     </section>
 
 </main>
@@ -776,17 +696,18 @@
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
-          const currentPath = window.location.pathname;
-          const links = document.querySelectorAll(".navbar-nav .nav-link");
+            const currentPath = window.location.pathname;
+            const links = document.querySelectorAll(".navbar-nav .nav-link");
         
-          links.forEach(link => {
-            const href = link.getAttribute("href");
-            if (currentPath.includes(href)) {
-              link.classList.add("active");
-            }
-          });
+            links.forEach(link => {
+                const href = link.getAttribute("href");
+                if (currentPath.includes(href)) {
+                link.classList.add("active");
+                }
+            });
         });
         </script>
 
-    <script src="//code.tidio.co/0uq2bawueetlg6unxm8mk36hcbjzg55f.js" async></script></body>
+    <script src="consent.js" defer></script>
+</body>
 </html>

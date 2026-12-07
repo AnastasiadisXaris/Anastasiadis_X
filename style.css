@@ -94,8 +94,10 @@ body {
 }
 
 .hero-img {
+    display: block;
     width: 500px;
     max-width: 100%;
+    object-fit: contain;
     border-radius: 15px;
     box-shadow: 0 8px 24px rgba(0,0,0,0.3);
 }
@@ -613,19 +615,15 @@ main {
     .hero h1 {
         font-size: 2rem;
     }
-
     .hero p {
         font-size: 1rem;
     }
-
     .navbar-nav {
         text-align: center;
     }
-
     .navbar-nav .nav-item {
         margin-bottom: 10px;
     }
-
     .card {
         margin-bottom: 20px;
     }
@@ -1151,11 +1149,9 @@ aside {
         flex-direction: row;
         text-align: left;
     }
-
     .hero-img {
         max-width: 400px;
     }
-
     .hero-text {
         flex: 1;
     }
@@ -1451,4 +1447,109 @@ header nav ul li a:hover {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     border-radius: 8px;
+}
+/* =========================================================
+    ΜΠΛΕ HEADER + ΜΕΓΑΛΥΤΕΡΗ ΕΙΚΟΝΑ HERO
+    (να μπει στο ΤΕΛΟΣ του αρχείου style.css)
+========================================================= */
+
+:root {
+    --brand-blue: #1655b3;   /* το ίδιο μπλε με τα κουμπιά (.btn-primary) */
+}
+
+/* 1) Το "πλαίσιο": header, μπάρα social και μενού πλοήγησης.
+      Το :not(.dark-mode) κρατάει το σκούρο χρώμα όταν είναι ενεργό το dark mode. */
+body:not(.dark-mode) header,
+body:not(.dark-mode) .topbar-social {
+    background-color: var(--brand-blue);
+}
+
+body:not(.dark-mode) .navbar.bg-dark,
+body:not(.dark-mode) .navbar.bg-dark.scrolled {   /* .scrolled = όταν κάνεις scroll */
+    background-color: var(--brand-blue) !important;
+}
+
+body:not(.dark-mode) .topbar-social {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* 2) Hover που διαβάζεται πάνω σε μπλε (το παλιό ήταν γαλάζιο/gradient) */
+body:not(.dark-mode) .topbar-social a:hover {
+    color: #fff;
+    opacity: 0.8;
+}
+
+body:not(.dark-mode) .navbar-nav .nav-link:hover {
+    background: rgba(255, 255, 255, 0.18);
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: #fff;
+    border-radius: 6px;
+}
+
+body:not(.dark-mode) .navbar-nav .nav-link::after,
+body:not(.dark-mode) .navbar-nav .nav-link.active::after {
+    background: #fff;        /* λευκή υπογράμμιση αντί για ροζ/μωβ */
+    animation: none;
+}
+
+/* Ασφάλεια: ο σύνδεσμος γλώσσας (GB || GR) και ο τίτλος του μενού μένουν λευκοί */
+body:not(.dark-mode) header > .nav-item > .nav-link,
+body:not(.dark-mode) .navbar-brand {
+    color: #fff;
+}
+
+/* 3) Εικόνα hero: γεμίζει όλη τη στήλη της, με στρογγυλεμένες γωνίες.
+    Το padding: 0 είναι το σημαντικό: πιο πάνω στο αρχείο υπάρχει κανόνας
+    .hero-img με padding: 30px 80px και max-width: 400px, που την έκανε να
+    φαίνεται μικρή μέσα στο πλαίσιο. */
+.portfolio-hero .hero-img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    padding: 0;
+    border-radius: 20px;
+    box-shadow: 0 12px 32px rgba(13, 110, 253, 0.25);
+}
+
+/* Σημαίες γλώσσας */
+.lang-switch {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    margin: 6px 0;
+    list-style: none;
+}
+.lang-switch a { display: inline-block; line-height: 0; }
+.lang-switch img {
+    width: 30px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6);
+    transition: transform 0.2s, opacity 0.2s;
+}
+.lang-switch a:not([aria-current]) img { opacity: 0.85; }
+.lang-switch a:hover img { opacity: 1; transform: translateY(-2px); }
+.lang-switch a[aria-current] img { box-shadow: 0 0 0 2px #fff; }  /* η τρέχουσα γλώσσα */
+
+/* Κεντρική τοποθέτηση σημαιών */
+.topbar-social {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* Σημαίες ακριβώς στο κέντρο */
+.topbar-social .lang-switch {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
 }

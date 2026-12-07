@@ -2,24 +2,10 @@
 <html lang="el">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FYX9B5NM4D"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-        gtag('config', 'G-FYX9B5NM4D');
-    </script>
-
-
     <meta charset="UTF-8">
 
     <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+        content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
 
@@ -27,477 +13,246 @@
         Web Development & APIs | Αναστασιάδης Θεοχάρης
     </title>
 
-
     <meta name="description"
-          content="Web Development, responsive applications, backend services, REST APIs και data-driven web solutions με Python, JavaScript και σύγχρονες τεχνολογίες ανάπτυξης.">
+        content="Web Development, responsive applications, backend services, REST APIs και data-driven web solutions με Python, JavaScript και σύγχρονες τεχνολογίες ανάπτυξης.">
 
 
     <meta name="keywords"
-          content="Web Development, Web Applications, REST APIs, Python, Django, Flask, FastAPI, JavaScript, HTML5, CSS3, Bootstrap, Backend, Frontend, Data-Driven Applications">
+        content="Web Development, Web Applications, REST APIs, Python, Django, Flask, FastAPI, JavaScript, HTML5, CSS3, Bootstrap, Backend, Frontend, Data-Driven Applications">
 
 
     <meta name="author"
-          content="Θεοχάρης Αναστασιάδης">
+        content="Θεοχάρης Αναστασιάδης">
 
 
     <!-- Favicon -->
 
     <link rel="icon"
-          type="image/x-icon"
-          href="./photos/anastasiadis-fav.ico">
+        type="image/x-icon"
+        href="./photos/Anastasiadis-logo.ico">
 
 
     <!-- Bootstrap -->
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-
+        rel="stylesheet">
 
     <!-- Animate.css -->
-
     <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- Font Awesome -->
-
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-          rel="stylesheet">
-
+        rel="stylesheet">
 
     <!-- Custom CSS -->
-
     <link rel="stylesheet"
-          href="style.css">
-
+        href="style.css">
 
     <style>
 
-        /* =========================================
-           WEB DEVELOPMENT PAGE
-        ========================================= */
+/* =========================================
+    WEB DEVELOPMENT PAGE
+========================================= */
 
         .web-hero {
-
             padding: 90px 20px;
-
             background:
                 linear-gradient(
                     135deg,
                     rgba(13, 110, 253, 0.08),
                     rgba(13, 202, 240, 0.06)
                 );
-
-            border-bottom:
-                1px solid rgba(128, 128, 128, 0.15);
+            border-bottom:1px solid rgba(128, 128, 128, 0.15);
         }
 
-
         .web-hero .badge {
-
             font-size: 0.85rem;
-
             letter-spacing: 0.5px;
-
             padding: 9px 14px;
         }
 
-
         .web-hero h1 {
-
             font-size:
                 clamp(2.3rem, 5vw, 4rem);
-
             font-weight: 700;
-
             line-height: 1.15;
         }
 
-
         .web-hero .lead {
-
             max-width: 850px;
-
             margin: 20px auto;
-
             font-size: 1.15rem;
-
             line-height: 1.8;
         }
 
-
         .section-title {
-
             font-weight: 700;
-
             margin-bottom: 15px;
         }
 
-
         .section-subtitle {
-
             max-width: 800px;
-
             margin: 0 auto 45px;
-
             color: #6c757d;
-
             line-height: 1.7;
         }
 
-
         .web-section {
-
             padding: 80px 20px;
         }
 
 
         .web-card {
-
             height: 100%;
-
-            border:
-                1px solid rgba(128, 128, 128, 0.18);
-
+            border:1px solid rgba(128, 128, 128, 0.18);
             border-radius: 16px;
-
-            transition:
-                all 0.3s ease;
-
-            background:
-                var(--bs-body-bg, #fff);
+            transition:all 0.3s ease;
+            background:var(--bs-body-bg, #fff);
         }
 
 
         .web-card:hover {
-
-            transform:
-                translateY(-6px);
-
-            box-shadow:
-                0 12px 30px rgba(0, 0, 0, 0.10);
+            transform:translateY(-6px);
+            box-shadow:0 12px 30px rgba(0, 0, 0, 0.10);
         }
 
 
         .web-icon {
-
             width: 58px;
-
             height: 58px;
-
             display: inline-flex;
-
             align-items: center;
-
             justify-content: center;
-
             border-radius: 14px;
-
             font-size: 1.4rem;
-
             margin-bottom: 20px;
-
-            background:
-                rgba(13, 110, 253, 0.10);
-
+            background:rgba(13, 110, 253, 0.10);
             color:
                 #0d6efd;
         }
 
 
         .architecture-card {
-
-            border-left:
-                4px solid #0d6efd;
+            border-left:4px solid #0d6efd;
         }
-
 
         .workflow {
-
-            position: relative;
+    position: relative;
         }
-
 
         .workflow-step {
-
             text-align: center;
-
             padding: 25px 15px;
-
             position: relative;
         }
 
-
         .workflow-number {
-
             width: 48px;
-
             height: 48px;
-
-            margin:
-                0 auto 15px;
-
+            margin:0 auto 15px;
             border-radius: 50%;
-
-            background:
-                #0d6efd;
-
+            background:#0d6efd;
             color: white;
-
             display: flex;
-
             align-items: center;
-
             justify-content: center;
-
             font-weight: 700;
         }
-
 
         .tech-badge {
-
             display: inline-block;
-
             padding: 9px 15px;
-
             margin: 5px;
-
-            border:
-                1px solid rgba(128, 128, 128, 0.25);
-
+            border:1px solid rgba(128, 128, 128, 0.25);
             border-radius: 50px;
-
             font-size: 0.9rem;
-
-            background:
-                rgba(128, 128, 128, 0.04);
+            background:rgba(128, 128, 128, 0.04);
         }
 
-
         .positioning-box {
-
             padding: 45px;
-
             border-radius: 20px;
-
-            background:
-                linear-gradient(
-                    135deg,
-                    #0d6efd,
-                    #084298
-                );
-
+            background:linear-gradient(135deg,#0d6efd,#084298);
             color: white;
         }
 
-
-        .positioning-box h2 {
-
-            font-weight: 700;
+        .positioning-box h2 {font-weight: 700;
         }
 
-
-        .positioning-flow {
-
-            font-size: 1.15rem;
-
-            font-weight: 600;
-
-            line-height: 2;
+        .positioning-flow {font-size: 1.15rem;font-weight: 600;line-height: 2;
         }
 
-
-        .cta-section {
-
-            padding: 75px 20px;
-
-            text-align: center;
-
-            background:
-                rgba(128, 128, 128, 0.06);
+        .cta-section {padding: 75px 20px;text-align: center;background:rgba(128, 128, 128, 0.06);
         }
-
 
         @media (max-width: 768px) {
-
-            .web-hero {
-
-                padding: 65px 15px;
+            .web-hero {padding: 65px 15px;
             }
-
-
-            .web-section {
-
-                padding: 55px 15px;
+            .web-section {padding: 55px 15px;
             }
-
-
-            .positioning-box {
-
-                padding: 30px 20px;
+            .positioning-box {padding: 30px 20px;
             }
-
         }
 
 
-        /* Dark mode */
-
-        body.dark-mode .web-card {
-
-            background:
-                #1b1f24;
-
-            border-color:
-                rgba(255, 255, 255, 0.10);
+/* Dark mode */
+        body.dark-mode .web-card {background:#1b1f24;border-color:rgba(255, 255, 255, 0.10);
         }
-
 
         body.dark-mode .web-hero {
-
-            background:
-                linear-gradient(
-                    135deg,
-                    rgba(13, 110, 253, 0.13),
-                    rgba(13, 202, 240, 0.08)
-                );
+            background:linear-gradient(135deg,rgba(13, 110, 253, 0.13),rgba(13, 202, 240, 0.08));
         }
 
-
-        body.dark-mode .section-subtitle {
-
-            color:
-                #adb5bd;
+        body.dark-mode .section-subtitle {color:#adb5bd;
         }
 
-
-        body.dark-mode .tech-badge {
-
-            border-color:
-                rgba(255, 255, 255, 0.15);
+        body.dark-mode .tech-badge {border-color:rgba(255, 255, 255, 0.15);
         }
 
-
-        body.dark-mode .cta-section {
-
-            background:
-                rgba(255, 255, 255, 0.04);
+        body.dark-mode .cta-section {background:rgba(255, 255, 255, 0.04);
         }
-
     </style>
-
 </head>
-
 
 <body>
 
-
     <!-- =========================================
-         HEADER
+        HEADER
     ========================================= -->
 
     <header>
 
-
-        <!-- Social Bar -->
-
-        <div class="topbar-social">
-
-            <a href="https://www.facebook.com/Mirmidonas"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="Facebook"
-               aria-label="Facebook">
-
-                <i class="fab fa-facebook-f"></i>
-
+    <!-- Social Bar πάνω δεξιά + LANGUAGE -->
+    <div class="topbar-social">
+        <span class="lang-switch">
+            <a href="Web-Development.html" aria-current="true" title="Ελληνικά">
+                <img src="./photos/gr.svg" alt="Ελληνικά" width="30" height="20">
             </a>
-
-
-            <a href="https://www.instagram.com/_anastasiadisxaris/"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="Instagram"
-               aria-label="Instagram">
-
-                <i class="fab fa-instagram"></i>
-
+            <a href="Web-Development-en.html" hreflang="en" title="Switch to English">
+                <img src="./photos/gb.svg" alt="English" width="30" height="20">
             </a>
-
-
-            <a href="https://x.com/MmaAcademy2"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="X"
-               aria-label="X">
-
-                <i class="fab fa-twitter"></i>
-
-            </a>
-
-
-            <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="LinkedIn"
-               aria-label="LinkedIn">
-
-                <i class="fab fa-linkedin-in"></i>
-
-            </a>
-
-
-            <a href="https://github.com/AnastasiadisXaris"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="GitHub"
-               aria-label="GitHub">
-
-                <i class="fab fa-github"></i>
-
-            </a>
-
-
-            <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA"
-               target="_blank"
-               rel="noopener noreferrer"
-               title="YouTube"
-               aria-label="YouTube">
-
-                <i class="fab fa-youtube"></i>
-
-            </a>
-
-        </div>
-
-
-
-        <!-- Navbar -->
-
-        
-        <!-- LANGUAGE -->
-<li class="nav-item ms-lg-2">
-    <a class="nav-link"
-       href="Web-Development-en.html"
-       title="Switch to English">
-        GB || GR
-    </a>
+        </span>
+            <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
     
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark"
-             data-bs-theme="dark">
+            data-bs-theme="dark">
 
             <div class="container-fluid">
 
-
                 <div class="d-flex align-items-center">
 
-                    <img src="./photos/Anastasiadis-logo.jpg"
-                         alt="Logo"
-                         class="dark-mode-icon me-2"
-                         style="height: 40px;">
+                    <img src="./photos/Anastasiadis_logo.png" alt="Logo" class="dark-mode-icon me-2" style="height: 40px; border-radius: 6px;">
 
 
                     <a class="navbar-brand mb-0"
-                       href="index.html">
+                        href="index.html">
 
                         Αναστασιάδης Θεοχάρης
 
@@ -659,7 +414,8 @@
 
 
 
-                        <li class="nav-item">
+                        <li class="nav-item"><a class="nav-link" href="lessons.html"><i class="fa fa-chalkboard-teacher"></i> Μαθήματα</a></li>
+                    <li class="nav-item">
 
                             <a class="nav-link"
                                href="projects.html">
@@ -2813,6 +2569,7 @@
 
 
                     </form>
+        <small class="d-block mt-2 text-white-50">Με την εγγραφή αποδέχεστε την <a class="text-info" href="privacy.html">Πολιτική Απορρήτου</a>.</small>
 
 
                     <div id="newsletter-message"
@@ -3048,13 +2805,7 @@
 
 
 
-    <!-- Tidio -->
-
-    <script src="//code.tidio.co/0uq2bawueetlg6unxm8mk36hcbjzg55f.js"
-            async>
-    </script>
-
-
+    <script src="consent.js" defer></script>
 </body>
 
 </html>

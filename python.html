@@ -1,19 +1,10 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYX9B5NM4D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-FYX9B5NM4D');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Αναστασιάδης - Κόσμος της Python</title>
-    <link rel="icon" type="image/x-icon" href="./photos/anastasiadis-fav.ico">
+    <link rel="icon" type="image/x-icon" href="./photos/Anastasiadis-logo.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
@@ -22,26 +13,29 @@
 <body>
 
 <header>
-        <!-- Social Bar πάνω δεξιά -->
+    
+    <!-- Social Bar πάνω δεξιά + LANGUAGE -->
     <div class="topbar-social">
-        <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
-    </div>
-<!-- LANGUAGE -->
-        <li class="nav-item ms-lg-2">
-            <a class="nav-link"
-             href="python-en.html"
-             title="Switch to English">
-             GB || GR
+        <span class="lang-switch">
+            <a href="python.html" aria-current="true" title="Ελληνικά">
+                <img src="./photos/gr.svg" alt="Ελληνικά" width="30" height="20">
             </a>
+            <a href="python-en.html" hreflang="en" title="Switch to English">
+                <img src="./photos/gb.svg" alt="English" width="30" height="20">
+            </a>
+        </span>
+            <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <div class="d-flex align-items-center">
-                     <img src="./photos/Anastasiadis-logo.jpg" alt="Logo" class="dark-mode-icon me-2" style="height: 40px;">
+                    <img src="./photos/Anastasiadis_logo.png" alt="Logo" class="dark-mode-icon me-2" style="height: 40px; border-radius: 6px;">
                     <a class="navbar-brand mb-0" href="index.html">Αναστασιάδης Θεοχάρης <br><h6>|PHD Candidate | Data Scientist|</h6></a>
                 </div>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -63,7 +57,8 @@
                                 <li><a class="dropdown-item" href="Web-Development.html"><i class="fa fa-earth"></i> Web Development</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lessons.html"><i class="fa fa-chalkboard-teacher"></i> Μαθήματα</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
                         <li class="nav-item"><a class="nav-link" href="blog.html"><i class="fa fa-blog"></i>  Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa fa-envelope"></i>  Επικοινωνία</a></li>
                         <li class="nav-item">
@@ -90,7 +85,7 @@
             <h1 class="display-3 fw-bold">Python 🐍</h1>
 
             <p class="lead mt-3">
-                Προγραμματισμός · Data Science · Machine Learning · AI · Web Development
+                <em>Προγραμματισμός · Επιστήμη Δεδομένων · Μηχανική Μάθηση · Τεχνητή Νοημοσύνη  · Web Development</em>
             </p>
 
             <p class="mt-4 mx-auto" style="max-width: 850px;">
@@ -113,7 +108,7 @@
 
                 <h2>
                     <i class="fab fa-python"></i>
-                    Τι είναι η Python;
+                    <strong>Τι είναι η Python;</strong>
                 </h2>
 
                 <p>
@@ -134,8 +129,8 @@
                     Η πραγματική δύναμη της Python βρίσκεται στην
                     <strong>ευελιξία και τη δυνατότητα σύνδεσης διαφορετικών
                     τεχνολογικών περιοχών</strong>: από την επεξεργασία
-                    δεδομένων και το Machine Learning μέχρι τα APIs και
-                    τις web εφαρμογές.
+                    δεδομένων και τη Μηχανική Μάθηση μέχρι τα APIs και
+                    τις διαδικτυακές εφαρμογές.
                 </p>
 
             </div>
@@ -157,7 +152,7 @@
     <section class="container py-5">
 
         <h2 class="text-center mb-5">
-            Γιατί Python;
+            <strong>Γιατί Python;</strong>
         </h2>
 
         <div class="row g-4">
@@ -166,11 +161,11 @@
                 <div class="card h-100 shadow-sm text-center p-3">
                     <div class="card-body">
                         <i class="fas fa-graduation-cap fa-3x mb-3"></i>
-                        <h3 class="h5">Εύκολη εκμάθηση</h3>
+                        <h3 class="h5"><strong>Εύκολη εκμάθηση</strong></h3>
                         <p>
-                            Καθαρή και ευανάγνωστη σύνταξη που επιτρέπει
+                            <em>Καθαρή και ευανάγνωστη σύνταξη που επιτρέπει
                             στον αρχάριο να επικεντρωθεί στη λογική του
-                            προγραμματισμού.
+                            προγραμματισμού.</em>
                         </p>
                     </div>
                 </div>
@@ -180,11 +175,9 @@
                 <div class="card h-100 shadow-sm text-center p-3">
                     <div class="card-body">
                         <i class="fas fa-layer-group fa-3x mb-3"></i>
-                        <h3 class="h5">Ευελιξία</h3>
-                        <p>
-                            Από απλά scripts μέχρι σύνθετα συστήματα,
-                            web εφαρμογές και εφαρμογές Τεχνητής Νοημοσύνης.
-                        </p>
+                        
+                            <h3 class="h5"><strong>Ευελιξία</strong></h3>
+                                <p><em>Από απλά scripts μέχρι σύνθετα συστήματα, web εφαρμογές και εφαρμογές Τεχνητής Νοημοσύνης.</em></p>
                     </div>
                 </div>
             </div>
@@ -193,12 +186,10 @@
                 <div class="card h-100 shadow-sm text-center p-3">
                     <div class="card-body">
                         <i class="fas fa-users fa-3x mb-3"></i>
-                        <h3 class="h5">Ισχυρή κοινότητα</h3>
-                        <p>
-                            Τεράστια κοινότητα developers, ερευνητών και
-                            οργανισμών με πλούσια τεκμηρίωση και open-source
-                            projects.
-                        </p>
+                        
+                            <h3 class="h5"><strong>Ισχυρή κοινότητα</strong></h3>
+                        
+                            <p><em>Τεράστια κοινότητα developers, ερευνητών και οργανισμών με πλούσια τεκμηρίωση και open-source projects.</em></p>
                     </div>
                 </div>
             </div>
@@ -207,10 +198,10 @@
                 <div class="card h-100 shadow-sm text-center p-3">
                     <div class="card-body">
                         <i class="fas fa-cubes fa-3x mb-3"></i>
-                        <h3 class="h5">Πλούσιο οικοσύστημα</h3>
+                        <h3 class="h5"><strong>Πλούσιο οικοσύστημα</strong></h3>
                         <p>
-                            NumPy, Pandas, Scikit-learn, PyTorch, Django,
-                            FastAPI και εκατοντάδες ακόμη βιβλιοθήκες.
+                            <em>NumPy // Pandas // Scikit-learn // PyTorch // Django //
+                            FastAPI και εκατοντάδες ακόμη βιβλιοθήκες.</em>
                         </p>
                     </div>
                 </div>
@@ -221,12 +212,10 @@
     </section>
 
 
-    <!-- PYTHON ECOSYSTEM -->
+<!----------------------------- PYTHON ECOSYSTEM ---------------------------->
     <section class="container py-5">
 
-        <h2 class="text-center mb-5">
-            Το οικοσύστημα της Python
-        </h2>
+        <h2 class="text-center mb-5"> <strong>Το οικοσύστημα της Python.</strong> </h2>
 
         <div class="row g-4">
 
@@ -238,7 +227,7 @@
 
                         <h3 class="h4">
                             <i class="fas fa-chart-line"></i>
-                            Data Science
+                            <strong>Data Science</strong>
                         </h3>
 
                         <p>
@@ -246,11 +235,11 @@
                             επεξεργασία, εξερεύνηση και ανάλυση δεδομένων.
                         </p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>NumPy</strong> — αριθμητικοί υπολογισμοί</li>
                             <li><strong>Pandas</strong> — επεξεργασία δεδομένων</li>
                             <li><strong>Matplotlib</strong> — οπτικοποίηση</li>
-                            <li><strong>Seaborn</strong> — στατιστικά γραφήματα</li>
+                            <li><strong>Seaborn</strong> — στατιστικά γραφήματα</li></em>
                         </ul>
 
                     </div>
@@ -266,21 +255,15 @@
                     <div class="card-body">
 
                         <h3 class="h4">
-                            <i class="fas fa-brain"></i>
-                            Machine Learning
-                        </h3>
+                            <i class="fas fa-brain"></i><strong>Μηχανική Μάθηση</strong></h3>
 
-                        <p>
-                            Η Python παρέχει ένα ολοκληρωμένο οικοσύστημα για
-                            την ανάπτυξη, εκπαίδευση και αξιολόγηση μοντέλων
-                            Machine Learning.
-                        </p>
+                        <p>Η Python παρέχει ένα ολοκληρωμένο οικοσύστημα για την ανάπτυξη, εκπαίδευση και αξιολόγηση μοντέλων Μηχανική Μάθηση.</p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>Scikit-learn</strong></li>
                             <li><strong>PyTorch</strong></li>
                             <li><strong>TensorFlow</strong></li>
-                            <li><strong>Keras</strong></li>
+                            <li><strong>Keras</strong></li></em>
                         </ul>
 
                     </div>
@@ -296,20 +279,15 @@
                     <div class="card-body">
 
                         <h3 class="h4">
-                            <i class="fas fa-robot"></i>
-                            Artificial Intelligence
-                        </h3>
+                            <i class="fas fa-robot"></i> <strong>Τεχνητή Νοημοσύνη</strong></h3>
 
-                        <p>
-                            Από predictive models και Natural Language
-                            Processing μέχρι σύγχρονες εφαρμογές Generative AI.
-                        </p>
+                        <p> Από προβλεπτικά μοντέλα (predictive models) και την Επεξεργασία Φυσική Γλώσσας (Natural Language Processing) μέχρι σύγχρονες εφαρμογές Gen AI.</p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>Natural Language Processing</strong></li>
                             <li><strong>Deep Learning</strong></li>
                             <li><strong>Predictive Analytics</strong></li>
-                            <li><strong>Intelligent Applications</strong></li>
+                            <li><strong>Intelligent Applications</strong></li></em>
                         </ul>
 
                     </div>
@@ -325,20 +303,18 @@
                     <div class="card-body">
 
                         <h3 class="h4">
-                            <i class="fas fa-globe"></i>
-                            Web Development
-                        </h3>
+                            <i class="fas fa-globe"></i><strong>Web Development</strong></h3>
 
                         <p>
                             Η Python χρησιμοποιείται ευρέως για backend
                             development και ανάπτυξη APIs και web εφαρμογών.
                         </p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>Django</strong></li>
                             <li><strong>Flask</strong></li>
                             <li><strong>FastAPI</strong></li>
-                            <li><strong>REST APIs</strong></li>
+                            <li><strong>REST APIs</strong></li></em>
                         </ul>
 
                     </div>
@@ -354,9 +330,7 @@
                     <div class="card-body">
 
                         <h3 class="h4">
-                            <i class="fas fa-gears"></i>
-                            Automation
-                        </h3>
+                            <i class="fas fa-gears"></i><strong>Automation</strong></h3>
 
                         <p>
                             Η Python μπορεί να αυτοματοποιήσει επαναλαμβανόμενες
@@ -364,11 +338,11 @@
                             και υπηρεσίες.
                         </p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>Scripts</strong></li>
                             <li><strong>Data Processing</strong></li>
                             <li><strong>API Integration</strong></li>
-                            <li><strong>Task Automation</strong></li>
+                            <li><strong>Task Automation</strong></li></em>
                         </ul>
 
                     </div>
@@ -384,9 +358,7 @@
                     <div class="card-body">
 
                         <h3 class="h4">
-                            <i class="fas fa-chalkboard-teacher"></i>
-                            Εκπαίδευση
-                        </h3>
+                            <i class="fas fa-chalkboard-teacher"></i><strong>Εκπαίδευση</strong></h3>
 
                         <p>
                             Η Python αποτελεί εξαιρετικό εργαλείο για τη
@@ -394,11 +366,11 @@
                             εκπαιδευτικών εφαρμογών.
                         </p>
 
-                        <ul>
+                        <ul><em>
                             <li><strong>Programming Fundamentals</strong></li>
                             <li><strong>Algorithmic Thinking</strong></li>
                             <li><strong>Interactive Learning</strong></li>
-                            <li><strong>Educational Applications</strong></li>
+                            <li><strong>Educational Applications</strong></li></em>
                         </ul>
 
                     </div>
@@ -424,7 +396,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-code fa-2x mb-2"></i>
                     <h3 class="h6">Python</h3>
-                    <small>Programming Fundamentals</small>
+                    <small>Βασικές αρχές προγραμματισμού</small>
                 </div>
             </div>
 
@@ -432,7 +404,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-database fa-2x mb-2"></i>
                     <h3 class="h6">Data</h3>
-                    <small>Data Processing</small>
+                    <small>Επεξεργασία Δεδομένων</small>
                 </div>
             </div>
 
@@ -440,7 +412,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-chart-bar fa-2x mb-2"></i>
                     <h3 class="h6">Analysis</h3>
-                    <small>Data Analysis</small>
+                    <small>Ανάλυση Δεδομένων</small>
                 </div>
             </div>
 
@@ -448,7 +420,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-brain fa-2x mb-2"></i>
                     <h3 class="h6">ML</h3>
-                    <small>Machine Learning</small>
+                    <small>Μηχανική Μάθηση</small>
                 </div>
             </div>
 
@@ -456,7 +428,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-robot fa-2x mb-2"></i>
                     <h3 class="h6">AI</h3>
-                    <small>Artificial Intelligence</small>
+                    <small>Τεχνητή Νοημοσύνη</small>
                 </div>
             </div>
 
@@ -464,7 +436,7 @@
                 <div class="p-3 border rounded h-100">
                     <i class="fas fa-laptop-code fa-2x mb-2"></i>
                     <h3 class="h6">Apps</h3>
-                    <small>Real-world Applications</small>
+                    <small>Real-world Εφαρμογές </small>
                 </div>
             </div>
 
@@ -500,9 +472,9 @@
 
                 <p>
                     Ιδιαίτερο ενδιαφέρον παρουσιάζει η αξιοποίηση της Python
-                    στη σύνδεση <strong>Data Science, Machine Learning και
+                    στη σύνδεση <strong>Επιστήμη των Δεδομένων, Μηχανική Μάθηση και 
                     Marketing Analytics</strong>, όπου τα δεδομένα μπορούν
-                    να μετατραπούν σε γνώση και υποστήριξη αποφάσεων.
+                    να μετατραπούν σε γνώση και υποστήριξη λήψης αποφάσεων.
                 </p>
 
             </div>
@@ -555,17 +527,17 @@
         <div class="text-center">
 
             <p class="lead">
-                <strong>Problem</strong>
+                <strong>Πρόβλημα</strong>
                 →
-                <strong>Data</strong>
+                <strong>Δεδομένα</strong>
                 →
                 <strong>Python</strong>
                 →
-                <strong>Analysis</strong>
+                <strong>Ανάλυση</strong>
                 →
-                <strong>ML / AI</strong>
+                <strong>Μηχανική Μάθηση / Τεχνητή Νοημοσύνη</strong>
                 →
-                <strong>Application</strong>
+                <strong>Εφαρμογές</strong>
             </p>
 
             <p class="mx-auto" style="max-width: 850px;">
@@ -590,7 +562,7 @@
 
         <p class="text-center mb-5">
             Ενδεικτικά projects που συνδέουν Python, εκπαίδευση,
-            Machine Learning και εφαρμογές δεδομένων.
+            Μηχανική Μάθηση και εφαρμογές δεδομένων.
         </p>
 
         <div class="projects">
@@ -632,8 +604,7 @@
                 <h3>Python Roadmap</h3>
 
                 <p>
-                    Οδηγός εκμάθησης που οργανώνει τα βασικά στάδια
-                    και τις γνώσεις που απαιτούνται για την ανάπτυξη
+                    Οδηγός εκμάθησης που οργανώνει τα βασικά στάδια και τις γνώσεις που απαιτούνται για την ανάπτυξη
                     δεξιοτήτων στην Python.
                 </p>
 
@@ -659,8 +630,7 @@
                 <h3>Machine Learning API</h3>
 
                 <p>
-                    Ενδεικτική αρχιτεκτονική για την έκθεση ενός
-                    Machine Learning model μέσω web API.
+                    Ενδεικτική αρχιτεκτονική για την έκθεση ενός μοντέλου Μηχανικής Μάθησης μέσω web API.
                 </p>
 
                 <!-- Αντικατάστησε το URL με το πραγματικό repository -->
@@ -685,18 +655,14 @@
         <div class="text-center p-5 border rounded shadow-sm">
 
             <h2>
-                🐍 Fun Fact
+                🐍 Διασκεδαστική πληροφορία για την Python
             </h2>
 
             <p class="lead mt-3">
                 Η Python δεν πήρε το όνομά της από το φίδι!
             </p>
 
-            <p class="mx-auto" style="max-width: 750px;">
-                Ο Guido van Rossum επέλεξε το όνομα εμπνευσμένος από τη
-                βρετανική κωμική ομάδα <strong>Monty Python</strong> και
-                την τηλεοπτική σειρά
-                <em>Monty Python's Flying Circus</em>.
+            <p class="mx-auto" style="max-width: 750px;"> Ο Guido van Rossum επέλεξε το όνομα εμπνευσμένος από τη βρετανική κωμική ομάδα <strong>Monty Python</strong> και την τηλεοπτική σειρά <em>Monty Python's Flying Circus</em>.
             </p>
 
         </div>
@@ -708,7 +674,7 @@
     <section class="container py-5 text-center">
 
         <h2>
-            Python · Data · AI · Research · Education
+            Python · Δεδομένα · Τεχνητή Νοημοσύνη · Έρευνα · Εκπαίδευση
         </h2>
 
         <p class="lead mt-3 mx-auto" style="max-width: 800px;">
@@ -720,7 +686,7 @@
         <a
             href="projects.html"
             class="btn btn-primary btn-lg mt-3">
-            Δείτε τα Projects μου →
+            Δείτε τα Έργα μου →
         </a>
 
     </section>
@@ -763,6 +729,7 @@
             <button class="btn btn-info" type="submit">Εγγραφή</button>
         </div>
     </form>
+        <small class="d-block mt-2 text-white-50">Με την εγγραφή αποδέχεστε την <a class="text-info" href="privacy.html">Πολιτική Απορρήτου</a>.</small>
     <!-- Μήνυμα επιτυχίας ή αποτυχίας -->
     <div id="newsletter-message" class="mt-2"></div>
 </div>
@@ -893,6 +860,6 @@ document.getElementById("newsletter-form").addEventListener("submit", function(e
         });
         </script>
 
-    <script src="//code.tidio.co/0uq2bawueetlg6unxm8mk36hcbjzg55f.js" async></script>
+    <script src="consent.js" defer></script>
 </body>
 </html>

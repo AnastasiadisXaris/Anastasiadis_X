@@ -1,3 +1,4 @@
 {
-    "livePreview.defaultPreviewPath": "/blog.html"
+    "livePreview.defaultPreviewPath": "/blog.html",
+    "editor.linkedEditing": true
 }
