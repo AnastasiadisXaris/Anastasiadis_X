@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ιδιαίτερα Μαθήματα Πληροφορικής | Γυμνάσιο, Λύκειο, Πανελλήνιες</title>
+    <meta name="description" content="Ιδιαίτερα μαθήματα Πληροφορικής για μαθητές Γυμνασίου και Λυκείου, με προετοιμασία για τις Πανελλήνιες. Εξατομικευμένη διδασκαλία, κατανόηση αντί αποστήθισης, μεθοδική εξάσκηση.">
+    <link rel="canonical" href="https://anastasiadis-portofolio.vercel.app/idiaitera.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ιδιαίτερα Μαθήματα Πληροφορικής | Γυμνάσιο, Λύκειο, Πανελλήνιες">
+    <meta property="og:description" content="Εξατομικευμένη διδασκαλία, κατανόηση αντί αποστήθισης και μεθοδική προετοιμασία για τις Πανελλήνιες.">
+    <meta property="og:url" content="https://anastasiadis-portofolio.vercel.app/idiaitera.html">
+    <meta property="og:image" content="https://anastasiadis-portofolio.vercel.app/photos/Anastasiadis-logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/x-icon" href="./photos/Anastasiadis-logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ====================Landing page μαθημάτων — αυτόνομο CSS (χωρίς Bootstrap), portfolio (#0d6efd).================================================== */
+        :root {
+            --blue: #1655b3;
+            --blue-dark: #0b5ed7;
+            --navy: #14213d;
+            --ink: #1b2430;
+            --muted: #5b6675;
+            --soft: #f3f7fd;
+            --line: #e1e8f2;
+            --radius: 18px;
+            --shadow: 0 10px 30px rgba(13, 110, 253, 0.10);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--ink);
+            line-height: 1.6;
+            background: #fff;
+        }
+        h1, h2, h3 { line-height: 1.2; margin: 0 0 .6em; color: var(--navy); }
+        p { margin: 0 0 1em; }
+        a { color: var(--blue); }
+        img { max-width: 100%; height: auto; }
+        .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+        .center { text-align: center; }
+
+        a:focus-visible, button:focus-visible, input:focus-visible,
+        select:focus-visible, textarea:focus-visible, summary:focus-visible {
+            outline: 3px solid #ffbf47;
+            outline-offset: 2px;
+        }
+
+        /* ---------- κουμπιά ---------- */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: .55em;
+            font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+            padding: .85em 1.5em; border-radius: 10px; border: 2px solid var(--blue);
+            transition: background .15s, color .15s, transform .15s; text-align: center;
+        }
+        .btn-primary { background: var(--blue); color: #fff; }
+        .btn-primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); transform: translateY(-1px); }
+        .btn-outline { background: transparent; color: var(--blue); }
+        .btn-outline:hover { background: var(--blue); color: #fff; }
+        .btn-white { background: #fff; color: var(--blue); border-color: #fff; }
+        .btn-white:hover { background: #eaf2ff; }
+        .btn-lg { font-size: 1.08rem; padding: 1em 1.8em; }
+
+        /* ---------- επάνω μπάρα ---------- */
+        .top { background: var(--blue); color: #fff; }
+        .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+        .brand { color: #fff; text-decoration: none; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+        .brand small { display: block; font-weight: 400; opacity: .9; font-size: .78rem; line-height: 1.2; }
+        .top-actions { display: flex; gap: 10px; align-items: center; }
+        .top .btn { padding: .55em 1.1em; font-size: .95rem; }
+
+        /* ---------- hero ---------- */
+        .hero { background: linear-gradient(180deg, #eaf2ff 0%, #fff 100%); padding: 56px 0 64px; }
+        .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+        .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+        .pill { background: #fff; color: var(--blue); border: 1px solid #cfe0ff; border-radius: 999px; padding: .3em .9em; font-size: .88rem; font-weight: 600; }
+        .hero h1 { font-size: clamp(1.9rem, 4.2vw, 3rem); }
+        .hero .lead { font-size: 1.2rem; color: var(--muted); }
+        .checks { list-style: none; padding: 0; margin: 0 0 26px; }
+        .checks li { padding-left: 1.9em; position: relative; margin-bottom: .4em; font-weight: 500; }
+        .checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: #fff; background: var(--blue);
+            width: 1.35em; height: 1.35em; border-radius: 50%; font-size: .8em; display: grid; place-items: center; margin-top: .22em; }
+        .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+        .hint { color: var(--muted); font-size: .92rem; margin: 14px 0 0; }
+        .hero-img { width: 100%; max-width: 460px; aspect-ratio: 1 / 1; height: auto; margin: 0 auto; border-radius: 22%; box-shadow: 0 18px 40px rgba(13, 110, 253, .28); display: block; }
+
+        /* ---------- ενότητες ---------- */
+        section { padding: 64px 0; }
+        .alt { background: var(--soft); }
+        .eyebrow { color: var(--blue); font-weight: 700; letter-spacing: .04em; font-size: .85rem; text-transform: uppercase; margin-bottom: .6em; }
+        .section-title { font-size: clamp(1.5rem, 3vw, 2.1rem); }
+        .section-sub { color: var(--muted); max-width: 62ch; margin: 0 auto 2.2em; }
+        .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); }
+        .icon { width: 54px; height: 54px; border-radius: 14px; background: #e7f0ff; color: var(--blue); display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 16px; }
+        .card h3 { font-size: 1.2rem; }
+        .card p, .card li { color: var(--muted); }
+        .card ul { margin: 0; padding-left: 1.2em; }
+        .card li { margin-bottom: .45em; }
+
+        .approach { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }   /* 3 + 2 στοιχεία, ισορροπημένα */
+        .approach .item { grid-column: span 2; }
+        .approach .item:nth-child(n+4) { grid-column: span 3; }
+        .approach .item { display: flex; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+        .approach .icon { margin: 0; flex: none; }
+        .approach h3 { font-size: 1.05rem; margin-bottom: .25em; }
+        .approach p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+        .mid-cta { background: var(--blue); color: #fff; padding: 40px 0; }
+        .mid-cta .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+        .mid-cta h2 { color: #fff; margin: 0; font-size: 1.5rem; }
+
+        .profile { display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: center; max-width: 880px; margin: 0 auto; }
+        .avatar { width: 130px; height: 130px; border-radius: 50%; background: #e7f0ff; color: var(--blue); display: grid; place-items: center; font-size: 3rem; border: 4px solid var(--blue); }
+        .profile h3 { font-size: 1.4rem; margin-bottom: .1em; }
+        .role { color: var(--blue); font-weight: 600; margin-bottom: .8em; }
+
+        /* FAQ χωρίς JavaScript (<details>) */
+        .faq { max-width: 820px; margin: 0 auto; }
+        details { background: #fff; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 12px; }
+        summary { cursor: pointer; font-weight: 600; padding: 18px 22px; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: "+"; font-size: 1.5rem; color: var(--blue); line-height: 1; }
+        details[open] summary::after { content: "\2212"; }
+        details p { padding: 0 22px 18px; margin: 0; color: var(--muted); }
+
+        /* ---------- φόρμα ---------- */
+        .contact { background: linear-gradient(180deg, #eaf2ff 0%, #fff 100%); }
+        .contact-box { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); padding: 40px; }
+        .quick { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 28px; }
+        .or { text-align: center; color: var(--muted); font-size: .9rem; margin: 0 0 22px; }
+        form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .field { display: flex; flex-direction: column; gap: 6px; }
+        .field.full { grid-column: 1 / -1; }
+        label { font-weight: 600; font-size: .92rem; }
+        input, select, textarea {
+            font: inherit; padding: .75em .9em; border: 1px solid #c8d3e3; border-radius: 10px; background: #fff; color: var(--ink); width: 100%;
+        }
+        textarea { min-height: 110px; resize: vertical; }
+        .gotcha { position: absolute; left: -9999px; }
+        .note { font-size: .85rem; color: var(--muted); grid-column: 1 / -1; margin: 0; }
+        #lp-msg { grid-column: 1 / -1; border-radius: 10px; padding: 12px 16px; display: none; }
+        #lp-msg.error { display: block; background: #fdecec; color: #8a1c1c; }
+        .thanks { display: none; text-align: center; padding: 20px 0; }
+        .thanks.show { display: block; }
+        .thanks .icon { margin: 0 auto 16px; background: #e3f6e8; color: #1c8a43; }
+
+        footer { background: var(--navy); color: #cfd8e8; padding: 36px 0 12px; text-align: center; font-size: .92rem; }
+        footer a { color: #cfd8e8; }
+        footer p { margin: 0 0 .4em; }
+
+        /* σταθερή μπάρα επικοινωνίας στο κινητό */
+        .sticky { display: none; }
+
+        @media (max-width: 860px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+            .cards { grid-template-columns: 1fr; }
+            .approach { grid-template-columns: 1fr; }
+            .approach .item, .approach .item:nth-child(n+4) { grid-column: auto; }
+            .profile { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+            form { grid-template-columns: 1fr; }
+            .contact-box { padding: 26px 20px; }
+            .cta-row .btn-outline { display: none; }   /* η κλήση υπάρχει ήδη στη σταθερή μπάρα */
+            section { padding: 48px 0; }
+            body { padding-bottom: 74px; }
+            .sticky {
+                display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+                padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line);
+                box-shadow: 0 -6px 20px rgba(0, 0, 0, .08);
+            }
+            .sticky .btn { flex: 1; padding: .8em .6em; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            * { transition: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================================== ΕΠΑΝΩ ΜΠΑΡΑ  =========================================== -->
+    <header class="top">
+        <div class="wrap">
+            <a class="brand" href="./index.html" title="Προσωπικό portfolio">
+                <img src="./photos/Anastasiadis_logo.png" alt="Logo" class="dark-mode-icon me-2" style="height: 40px; border-radius: 6px;">
+                <span>Θεοχάρης Αναστασιάδης<small>Μαθήματα Πληροφορικής</small></span>
+            </a>
+            <div class="top-actions">
+                <a class="btn btn-white" href="tel:+306949612978" data-cta="top-call">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i> Κλήση
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+<!-- ====================================== 1. HERO =========================================== -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <div class="pills">
+                        <span class="pill">Γυμνάσιο</span>
+                        <span class="pill">Λύκειο</span>
+                        <span class="pill">Πανελλήνιες</span>
+                    </div>
+
+                    <h1>Μαθήματα Πληροφορικής με κατανόηση, μεθοδικότητα και στόχο</h1>
+                    <p class="lead">
+                        Ιδιαίτερα μαθήματα για μαθητές Γυμνασίου και Λυκείου,
+                        με προετοιμασία για τις Πανελλήνιες.
+                    </p>
+
+                    <ul class="checks">
+                        <li>Εξατομικευμένη διδασκαλία</li>
+                        <li>Κατανόηση αντί αποστήθισης</li>
+                        <li>Μεθοδική εξάσκηση και προετοιμασία Πανελληνίων</li>
+                    </ul>
+
+                    <div class="cta-row">
+                        <a class="btn btn-primary btn-lg" href="#contact" data-cta="hero-contact">
+                            Επικοινωνία για ιδιαίτερα μαθήματα
+                        </a>
+                        <a class="btn btn-outline btn-lg" href="tel:+306949612978" data-cta="hero-call">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i> Καλέστε
+                        </a>
+                    </div>
+
+                    <!-- ΕΛΕΓΞΤΕ: επιβεβαιώστε ότι ισχύει "δια ζώσης στην Κατερίνη ή online" -->
+                    <p class="hint">Δια ζώσης στην Κατερίνη ή online, κατόπιν συνεννόησης.</p>
+                </div>
+
+                <img class="hero-img" src="./photos/Anastasiadis_logo.png" width="720" height="720"
+                        alt="Λογότυπο Θεοχάρης Αναστασιάδης" fetchpriority="high">
+            </div>
+        </section>
+
+<!-- =========================== 2. ΣΕ ΠΟΙΟΥΣ ΑΠΕΥΘΥΝΟΝΤΑΙ ======================================== -->
+        <section>
+            <div class="wrap center">
+                <p class="eyebrow">Επίπεδα</p>
+                <h2 class="section-title">Σε ποιους απευθύνονται τα μαθήματα</h2>
+                <p class="section-sub">Το μάθημα προσαρμόζεται στην τάξη, στην ύλη και στις ανάγκες κάθε μαθητή.</p>
+
+                <div class="cards" style="text-align:left">
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></div>
+                        <h3>Γυμνάσιο</h3>
+                        <p>Κατανόηση βασικών εννοιών και σχολική υποστήριξη.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                        <h3>Λύκειο</h3>
+                        <p>Συστηματική μελέτη και κατανόηση της σχολικής ύλης.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                        <h3>Πανελλήνιες</h3>
+                        <p>Μεθοδική προετοιμασία στο μάθημα της Πληροφορικής.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- ================================== 3. Η ΔΙΔΑΚΤΙΚΗ ΠΡΟΣΕΓΓΙΣΗ =========================================== -->
+        <section class="alt">
+            <div class="wrap center">
+                <p class="eyebrow">Μέθοδος</p>
+                <h2 class="section-title">Η διδακτική προσέγγιση</h2>
+                <p class="section-sub">Στόχος είναι ο μαθητής να καταλαβαίνει, όχι απλώς να θυμάται.</p>
+
+                <div class="approach" style="text-align:left">
+                    <div class="item">
+                        <div class="icon"><i class="fa-solid fa-user" aria-hidden="true"></i></div>
+                        <div><h3>Εξατομικευμένη διδασκαλία</h3>
+                        <p>Το μάθημα προσαρμόζεται στο επίπεδο, στους ρυθμούς και στους στόχους του μαθητή.</p></div>
+                    </div>
+                    <div class="item">
+                        <div class="icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                        <div><h3>Κατανόηση αντί αποστήθισης</h3>
+                        <p>Εξηγείται το «γιατί» πίσω από κάθε έννοια, ώστε να λύνονται και άγνωστες ασκήσεις.</p></div>
+                    </div>
+                    <div class="item">
+                        <div class="icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+                        <div><h3>Μεθοδική εξάσκηση</h3>
+                        <p>Ασκήσεις σταδιακής δυσκολίας, από τα βασικά μέχρι θέματα τύπου εξετάσεων.</p></div>
+                    </div>
+                    <div class="item">
+                        <div class="icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+                        <div><h3>Ανάπτυξη υπολογιστικής σκέψης</h3>
+                        <p>Ο μαθητής μαθαίνει να αναλύει ένα πρόβλημα σε βήματα και να το μετατρέπει σε αλγόριθμο.</p></div>
+                    </div>
+                    <div class="item">
+                        <div class="icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+                        <div><h3>Συστηματική παρακολούθηση της προόδου</h3>
+                        <p>Σαφής εικόνα για το τι έχει κατακτηθεί και τι χρειάζεται ακόμη εξάσκηση.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!--================================================= ΕΝΔΙΑΜΕΣΟ CTA ========================================================-->
+        <div class="mid-cta">
+            <div class="wrap">
+                <h2>Θέλετε να συζητήσουμε τις ανάγκες του μαθητή;</h2>
+                <a class="btn btn-white btn-lg" href="#contact" data-cta="mid-contact">Επικοινωνία για ιδιαίτερα μαθήματα</a>
+            </div>
+        </div>
+
+
+<!-- ============================================= 4. ΤΙ ΠΕΡΙΛΑΜΒΑΝΟΥΝ ΤΑ ΜΑΘΗΜΑΤΑ ========================================== -->
+        <section>
+            <div class="wrap center">
+                <p class="eyebrow">Περιεχόμενο</p>
+                <h2 class="section-title">Τι περιλαμβάνουν τα μαθήματα</h2>
+                <p class="section-sub">Ανάλογα με την τάξη και τις ανάγκες του μαθητή.</p>
+
+                <!-- ΕΛΕΓΞΤΕ: προσαρμόστε τις λίστες στα αντικείμενα που πραγματικά προσφέρετε -->
+                <div class="cards" style="text-align:left">
+                    <div class="card">
+                        <h3>Γυμνάσιο</h3>
+                        <ul>
+                            <li>Υποστήριξη στην ύλη και στις εργασίες του σχολείου</li>
+                            <li>Βασικές έννοιες υπολογιστών και ψηφιακές δεξιότητες</li>
+                            <li>Αλγοριθμική σκέψη και πρώτα βήματα στον προγραμματισμό</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Λύκειο</h3>
+                        <ul>
+                            <li>Κατανόηση της σχολικής ύλης της Πληροφορικής</li>
+                            <li>Αλγόριθμοι και βασικά στοιχεία προγραμματισμού</li>
+                            <li>Ασκήσεις με σταδιακή δυσκολία και επανάληψη</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Πανελλήνιες</h3>
+                        <ul>
+                            <li>Επανάληψη ανά ενότητα της εξεταστέας ύλης (ΑΕΠΠ)</li>
+                            <li>Θέματα προηγούμενων ετών και ασκήσεις τύπου θεμάτων</li>
+                            <li>Εξάσκηση στη διαχείριση του χρόνου και στη διατύπωση της απάντησης</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="hint" style="margin-top:22px">Η προετοιμασία γίνεται σύμφωνα με την ισχύουσα εξεταστέα ύλη.</p>
+            </div>
+        </section>
+
+
+<!-- ============================= 5. ΕΚΠΑΙΔΕΥΤΙΚΟ ΠΡΟΦΙΛ ============================= -->
+        <section class="alt">
+            <div class="wrap">
+                <div class="center">
+                    <p class="eyebrow">Ο εκπαιδευτικός</p>
+                    <h2 class="section-title">Ποιος θα κάνει το μάθημα</h2>
+                </div>
+
+                <div class="profile">
+                    <img src="photos/Anastasiadis_Xaris.png"
+                        alt="Θεοχάρης Αναστασιάδης"
+                        class="rounded-circle mb-4 shadow"
+                        style="width: 170px; height: 170px; object-fit: cover;">
+                    <div>
+                        <h3>Θεοχάρης Αναστασιάδης</h3>
+                        <p class="role">Πληροφορική · Εκπαίδευση · Επιστήμη Δεδομένων</p>
+                        <p> Απόφοιτος Πληροφορικής του Ελληνικού Ανοικτού Πανεπιστημίου, με μεταπτυχιακές σπουδές
+                            στη Διδακτική των Θετικών Επιστημών & τις Νέες Τεχνολογίες (Δημοκρίτειο Πανεπιστήμιο) και στο Ψηφιακό Μάρκετινγκ (Ιόνιο Πανεπιστήμιο). Υποψήφιος διδάκτορας, με ερευνητική δραστηριότητα στην Επιστήμη
+                            Δεδομένων και την Τεχνητή Νοημοσύνη.
+                        </p>
+                        <a href="./about.html">Περισσότερα στο προσωπικό portfolio &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- ================================ 6. ΣΥΧΝΕΣ ΕΡΩΤΗΣΕΙΣ =============================================== -->
+        <section>
+            <div class="wrap">
+                <div class="center">
+                    <p class="eyebrow">FAQ</p>
+                    <h2 class="section-title">Συχνές ερωτήσεις</h2>
+                </div>
+
+                <div class="faq">
+                    <details>
+                        <summary>Σε ποιες τάξεις απευθύνονται τα μαθήματα;</summary>
+                        <p>Σε μαθητές Γυμνασίου και Λυκείου, καθώς και σε όσους προετοιμάζονται για τις Πανελλήνιες Εξετάσεις στο μάθημα της Πληροφορικής.</p>
+                    </details>
+                    <!-- ΕΛΕΓΞΤΕ: επιβεβαιώστε τη μορφή των μαθημάτων -->
+                    <details>
+                        <summary>Γίνονται online ή δια ζώσης;</summary>
+                        <p>Τα μαθήματα μπορούν να γίνουν δια ζώσης στην Κατερίνη ή online, κατόπιν συνεννόησης και ανάλογα με τη διαθεσιμότητα.</p>
+                    </details>
+                    <details>
+                        <summary>Πώς οργανώνεται η προετοιμασία για τις Πανελλήνιες;</summary>
+                        <p>Με μεθοδική επανάληψη ανά ενότητα, ασκήσεις τύπου θεμάτων και θέματα προηγούμενων ετών, ώστε ο μαθητής να αποκτήσει σιγουριά και σωστή διαχείριση του χρόνου.</p>
+                    </details>
+                    <details>
+                        <summary>Πώς γίνεται η πρώτη επικοινωνία;</summary>
+                        <p>Συμπληρώνετε την παρακάτω φόρμα ή με καλείτε / στέλνετε email. Θα επικοινωνήσω μαζί σας για να συζητήσουμε τις ανάγκες του μαθητή και να συμφωνήσουμε ημέρες και ώρες.</p>
+                    </details>
+                    <details>
+                        <summary>Τι στοιχεία χρειάζεται να στείλω;</summary>
+                        <p>Μόνο το όνομά σας, ένα στοιχείο επικοινωνίας και την τάξη του μαθητή. Δεν χρειάζονται άλλα προσωπικά δεδομένα του ανηλίκου.</p>
+                    </details>
+                    <!-- ΕΛΕΓΞΤΕ: αν θέλετε, γράψτε εδώ συγκεκριμένο κόστος ή εύρος τιμών -->
+                    <details>
+                        <summary>Ποιο είναι το κόστος;</summary>
+                        <p>Εξαρτάται από την τάξη, τη μορφή και τη συχνότητα των μαθημάτων. Επικοινωνήστε μαζί μου και θα σας δώσω σαφή πληροφόρηση.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+<!-- ==================================== 7. ΤΕΛΙΚΟ CTA + ΦΟΡΜΑ ===================================== -->
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <div class="contact-box">
+                    <div class="center">
+                        <p class="eyebrow">Επικοινωνία</p>
+                        <h2 class="section-title">Ας οργανώσουμε τη μελέτη της Πληροφορικής</h2>
+                        <p class="section-sub">Επικοινωνήστε μαζί μου για πληροφορίες σχετικά με τα μαθήματα.</p>
+                    </div>
+
+                    <div class="quick">
+                        <a class="btn btn-primary" href="tel:+306949612978" data-cta="form-call">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i> +30 6949612978
+                        </a>
+                        <a class="btn btn-outline" href="mailto:theoxarisanastasiadis9@gmail.com?subject=Ιδιαίτερα%20μαθήματα%20Πληροφορικής" data-cta="form-email">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email
+                        </a>
+                        <!-- Προαιρετικά WhatsApp: <a class="btn btn-outline" href="https://wa.me/306949612978">WhatsApp</a> -->
+                    </div>
+
+                    <p class="or">ή αφήστε τα στοιχεία σας και θα επικοινωνήσω μαζί σας</p>
+
+                    <form id="lp-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <div class="field">
+                            <label for="f-name">Όνομα γονέα</label>
+                            <input id="f-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="f-contact">Email ή τηλέφωνο</label>
+                            <input id="f-contact" name="contact" type="text" autocomplete="email" required>
+                        </div>
+                        <div class="field full">
+                            <label for="f-grade">Τάξη μαθητή</label>
+                            <select id="f-grade" name="grade" required>
+                                <option value="" selected disabled>Επιλέξτε τάξη</option>
+                                <option>Α΄ Γυμνασίου</option>
+                                <option>Β΄ Γυμνασίου</option>
+                                <option>Γ΄ Γυμνασίου</option>
+                                <option>Α΄ Λυκείου</option>
+                                <option>Β΄ Λυκείου</option>
+                                <option>Γ΄ Λυκείου (Πανελλήνιες)</option>
+                                <option>Άλλο / δεν είμαι σίγουρος</option>
+                            </select>
+                        </div>
+                        <div class="field full">
+                            <label for="f-msg">Σύντομο μήνυμα (προαιρετικό)</label>
+                            <textarea id="f-msg" name="message"></textarea>
+                        </div>
+
+                        <input type="hidden" name="_subject" value="Αίτημα μαθήματος (landing page)">
+                        <div class="gotcha" aria-hidden="true"><label>Μην συμπληρώσετε<input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
+
+                        <p class="note">
+                            Τα στοιχεία χρησιμοποιούνται μόνο για να απαντήσω στο αίτημά σας (<a href="./privacy.html">Πολιτική Απορρήτου</a>).
+                            Παρακαλώ μην συμπεριλαμβάνετε άλλα προσωπικά δεδομένα του ανηλίκου.
+                        </p>
+                        <div id="lp-msg" role="alert"></div>
+                        <div class="field full">
+                            <button type="submit" class="btn btn-primary btn-lg" data-cta="form-submit">Αποστολή αιτήματος</button>
+                        </div>
+                    </form>
+
+                    <div class="thanks" id="lp-thanks" role="status">
+                        <div class="icon"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+                        <h3>Ευχαριστώ!</h3>
+                        <p>Το αίτημά σας εστάλη. Θα επικοινωνήσω μαζί σας για να συζητήσουμε τις ανάγκες του μαθητή.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 Θεοχάρης Αναστασιάδης &middot; Κατερίνη, Πιερία</p>
+            <p><a href="./index.html">Προσωπικό portfolio</a></p>
+        </div>
+        <!-- το consent.js προσθέτει εδώ τους συνδέσμους "Πολιτική Απορρήτου" και "Ρυθμίσεις cookies" -->
+    </footer>
+
+    <!-- σταθερή μπάρα επικοινωνίας (μόνο κινητό) -->
+    <div class="sticky">
+        <a class="btn btn-outline" href="tel:+306949612978" data-cta="sticky-call"><i class="fa-solid fa-phone" aria-hidden="true"></i> Κλήση</a>
+        <a class="btn btn-primary" href="#contact" data-cta="sticky-contact">Αίτημα μαθήματος</a>
+    </div>
+
+    <script>
+    (function () {
+        var form = document.getElementById("lp-form");
+        var msg = document.getElementById("lp-msg");
+        var thanks = document.getElementById("lp-thanks");
+        var btn = form.querySelector('button[type="submit"]');
+        var FALLBACK = "Η αποστολή δεν ολοκληρώθηκε. Παρακαλώ καλέστε στο +30 6949612978 ή στείλτε email στο theoxarisanastasiadis9@gmail.com.";
+
+        // Οι μετρήσεις φορτώνουν ΜΟΝΟ αν ο επισκέπτης έχει δώσει συγκατάθεση (βλ. consent.js).
+        function track(name, params) {
+            try {
+                if (window.gtag) window.gtag("event", name, params || {});
+                if (window.fbq) window.fbq("track", name === "generate_lead" ? "Lead" : "Contact");
+            } catch (e) { /* ignore */ }
+        }
+
+        document.addEventListener("click", function (e) {
+            var a = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+            if (a) track("contact", { method: a.getAttribute("href").indexOf("tel:") === 0 ? "phone" : "email" });
+        });
+
+        function showError(text) {
+            msg.textContent = text;
+            msg.className = "error";
+        }
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            msg.className = ""; msg.textContent = "";
+
+            if (form.action.indexOf("YOUR_FORM_ID") !== -1) {   // η φόρμα δεν έχει ρυθμιστεί ακόμα
+                showError(FALLBACK);
+                return;
+            }
+
+            var label = btn.textContent;
+            btn.disabled = true; btn.textContent = "Αποστολή…";
+
+            fetch(form.action, {
+                method: "POST",
+                body: new FormData(form),
+                headers: { "Accept": "application/json" }
+            }).then(function (r) {
+                if (!r.ok) throw new Error("bad status");
+                form.reset();
+                form.style.display = "none";
+                thanks.className = "thanks show";
+                thanks.scrollIntoView({ behavior: "smooth", block: "center" });
+                track("generate_lead", { form: "idiaitera" });
+            }).catch(function () {
+                showError(FALLBACK);
+            }).then(function () {
+                btn.disabled = false; btn.textContent = label;
+            });
+        });
+    })();
+    </script>
+
+    <script src="consent.js" defer></script>
+</body>
+</html>

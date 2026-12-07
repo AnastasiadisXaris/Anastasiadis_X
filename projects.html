@@ -1,19 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="el">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYX9B5NM4D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-FYX9B5NM4D');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Αναστασιάδης - Projects</title>
-    <link rel="icon" type="image/x-icon" href="./photos/anastasiadis-fav.ico">
+    <link rel="icon" type="image/x-icon" href="./photos/Anastasiadis-logo.ico">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
@@ -23,26 +14,29 @@
 <body>
     
 <header>
-        <!-- Social Bar πάνω δεξιά -->
+    
+    <!-- Social Bar πάνω δεξιά + LANGUAGE -->
     <div class="topbar-social">
-        <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
-    </div> 
-<!-- LANGUAGE -->
-        <li class="nav-item ms-lg-2">
-            <a class="nav-link"
-             href="projects-en.html"
-             title="Switch to English">
-             GB || GR
+        <span class="lang-switch">
+            <a href="projects.html" aria-current="true" title="Ελληνικά">
+                <img src="./photos/gr.svg" alt="Ελληνικά" width="30" height="20">
             </a>
+            <a href="projects-en.html" hreflang="en" title="Switch to English">
+                <img src="./photos/gb.svg" alt="English" width="30" height="20">
+            </a>
+        </span>
+            <a href="https://www.facebook.com/Mirmidonas" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_anastasiadisxaris/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MmaAcademy2" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/theoxaris-anastasiadis-ba69a8121/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AnastasiadisXaris" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.youtube.com/channel/UCkEfoBt3-PytDDySNzJ7COA" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
                 <div class="d-flex align-items-center">
-                     <img src="./photos/Anastasiadis-logo.jpg" alt="Logo" class="dark-mode-icon me-2" style="height: 40px;">
+                    <img src="./photos/Anastasiadis_logo.png" alt="Logo" class="dark-mode-icon me-2" style="height: 40px; border-radius: 6px;">
                     <a class="navbar-brand mb-0" href="index.html">Αναστασιάδης Θεοχάρης <br><h6>|PHD Candidate | Data Scientist|</h6></a>
                 </div>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -64,7 +58,8 @@
                                 <li><a class="dropdown-item" href="Web-Development.html"><i class="fa fa-earth"></i> Web Development</a></li>
                             </ul>
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lessons.html"><i class="fa fa-chalkboard-teacher"></i> Μαθήματα</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa fa-code"> </i>  Projects</a></li>
                         <li class="nav-item"><a class="nav-link" href="blog.html"><i class="fa fa-blog"></i>  Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html"><i class="fa fa-envelope"></i>  Επικοινωνία</a></li>
                         <li class="nav-item">
@@ -81,113 +76,84 @@
 <main>
 
     <!-- =========================================================
-         HERO
-         ========================================================= -->
+        HERO
+========================================================= -->
 
     <section class="portfolio-hero">
-
         <div class="container">
-
             <div class="row align-items-center min-vh-75">
-
                 <div class="col-lg-8 mx-auto text-center">
-
                     <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
-                        Projects · Research · Technology
+                        Projects · Έρευνα · Τεχνολογία
                     </span>
 
                     <h1 class="display-4 fw-bold mb-4">
-                        Selected Projects
+                Επιλεγμένα έργα
                     </h1>
+                        <p class="lead mb-4">
+                            <em>Python · Επιστήμη των Δεδομένων · Τεχνητή Νοημοσύνη · Μηχανική Μάθηση ·
+                            Web Development · Ανάλυση Μάρκετινγκ</em>
+                        </p>
 
-                    <p class="lead mb-4">
-                        Python · Data Science · AI · Machine Learning ·
-                        Web Development · Marketing Analytics
-                    </p>
-
-                    <p class="hero-description mx-auto">
-                        Εφαρμογές και έργα που συνδέουν τον προγραμματισμό,
-                        την επιστήμη των δεδομένων και την τεχνητή νοημοσύνη
-                        με πραγματικές ανάγκες και προβλήματα.
-                    </p>
-
+                        <p class="hero-description mx-auto">
+                            Εφαρμογές και έργα που συνδέουν τον προγραμματισμό, την επιστήμη των δεδομένων και την τεχνητή νοημοσύνη με πραγματικές ανάγκες και προβλήματα.
+                        </p>
                     <a href="#projects" class="btn btn-primary btn-lg mt-3">
                         <i class="fas fa-rocket me-2"></i>
-                        Explore Projects
+                    Περιήγηση στα projects
                     </a>
-
                 </div>
-
             </div>
-
         </div>
-
     </section>
 
 
-    <!-- =========================================================
-         INTRO
-         ========================================================= -->
+<!-- =========================================================
+        INTRO
+========================================================= -->
 
     <section class="portfolio-section">
 
         <div class="container">
-
             <div class="text-center mb-5">
-
                 <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
-                    My Work
+                    Τα Έργα μου
                 </span>
-
-                <h2 class="section-title">
-                    Projects & Applications
-                </h2>
-
+                    <h2 class="section-title">
+                        Έργα & Εφαρμογές
+                    </h2>
                 <p class="section-subtitle mx-auto">
-                    Μια επιλογή από projects που έχω αναπτύξει ή βρίσκονται
-                    σε εξέλιξη, με έμφαση στην Python, την ανάλυση δεδομένων,
-                    το Machine Learning, την Τεχνητή Νοημοσύνη και τις
-                    web εφαρμογές.
+                    Μια επιλογή από projects που έχω αναπτύξει ή βρίσκονται σε εξέλιξη, με έμφαση στην Python, την ανάλυση δεδομένων, το Μηχανική Μάθηση, την Τεχνητή Νοημοσύνη και τις web εφαρμογές.
                 </p>
-
             </div>
 
 
             <!-- Project categories -->
 
             <div class="text-center mb-5">
-
                 <span class="tech-badge me-2 mb-2">
                     <i class="fab fa-python me-1"></i> Python
                 </span>
-
                 <span class="tech-badge me-2 mb-2">
-                    <i class="fas fa-chart-line me-1"></i> Data Science
+                    <i class="fas fa-chart-line me-1"></i> Επιστήμη των Δεδομένων
                 </span>
-
                 <span class="tech-badge me-2 mb-2">
-                    <i class="fas fa-robot me-1"></i> AI / ML
+                    <i class="fas fa-robot me-1"></i> Τεχνητή Νοημοσύνη / Μηχανική Μάθηση
                 </span>
-
                 <span class="tech-badge me-2 mb-2">
                     <i class="fas fa-code me-1"></i> Web Development
                 </span>
-
                 <span class="tech-badge me-2 mb-2">
-                    <i class="fas fa-bullhorn me-1"></i> Marketing Analytics
+                    <i class="fas fa-bullhorn me-1"></i> Ανάλυση Μάρκετινγκ
                 </span>
-
             </div>
-
         </div>
 
     </section>
 
 
 
-    <!-- =========================================================
-         FEATURED PROJECTS
-         ========================================================= -->
+<!-- =======================================  FEATURED PROJECTS ====================================================== -->
 
     <section id="projects" class="portfolio-section bg-light">
 
@@ -196,11 +162,11 @@
             <div class="text-center mb-5">
 
                 <span class="badge bg-success rounded-pill px-3 py-2 mb-3">
-                    Featured Work
+                    Επιλεγμένα Έργα
                 </span>
 
                 <h2 class="section-title">
-                    Selected Projects
+                    Επιλεγμένα Projects
                 </h2>
 
                 <p class="section-subtitle mx-auto">
@@ -214,20 +180,16 @@
             <div class="row g-4">
 
 
-                <!-- =================================================
-                     PROJECT 1 — PYTHON
-                     ================================================= -->
+<!-- ================================================= PROJECT 1 — PYTHON ================================================= -->
 
                 <div class="col-md-6 col-xl-4">
 
                     <div class="portfolio-card h-100 d-flex flex-column">
-
                         <div class="portfolio-icon">
                             <i class="fab fa-python"></i>
                         </div>
-
                         <span class="badge bg-primary align-self-start mb-3">
-                            Python · Education
+                            Python · Εκπαίδευση
                         </span>
 
                         <h3>
@@ -249,22 +211,22 @@
                                 </span>
 
                                 <span class="tech-badge">
-                                    Education
+                                    Εκπαίδευση
                                 </span>
 
                                 <span class="tech-badge">
-                                    Web
+                                    Διαδίκτυο
                                 </span>
 
                             </div>
 
                             <a href="https://anastasiadisxaris.github.io/Python_learnign_platform/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-primary">
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary">
 
                                 <i class="fas fa-external-link-alt me-2"></i>
-                                View Platform
+                                Δείτε την πλατφόρμα
 
                             </a>
 
@@ -275,9 +237,7 @@
                 </div>
 
 
- <!-- =================================================
-                     PROJECT 2 — PYTHON ROADMAP
-                     ================================================= -->
+<!-- ================================  PROJECT 2 — PYTHON ROADMAP  ========================================= -->
 
                 <div class="col-md-6 col-xl-4">
 
@@ -288,7 +248,7 @@
                         </div>
 
                         <span class="badge bg-primary align-self-start mb-3">
-                            Python · Learning · Web
+                            Python · Εκπαίδευση · Διαδίκτυο
                         </span>
 
                         <h3>
@@ -303,63 +263,46 @@
                         </p>
 
                         <div class="mt-auto">
-
                             <div class="mb-3">
-
                                 <span class="tech-badge">
                                     Python
                                 </span>
-
                                 <span class="tech-badge">
                                     HTML
                                 </span>
-
                                 <span class="tech-badge">
                                     CSS
                                 </span>
-
                                 <span class="tech-badge">
                                     JavaScript
                                 </span>
-
                                 <span class="tech-badge">
                                     D3.js
                                 </span>
-
                             </div>
 
                             <a href="https://anastasiadisxaris.github.io/Python-Roadmap/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-primary">
-
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary">
                                 <i class="fas fa-external-link-alt me-2"></i>
-                                View Roadmap
-
+                                Δείτε το Roadmap
                             </a>
-
                         </div>
-
                     </div>
-
                 </div>
 
-                <!-- =================================================
-                     PROJECT 3 — AI
-                     ================================================= -->
+<!-- ================================================= PROJECT 3 — AI ================================================= -->
 
                 <div class="col-md-6 col-xl-4">
 
                     <div class="portfolio-card h-100 d-flex flex-column">
-
                         <div class="portfolio-icon">
                             <i class="fas fa-robot"></i>
                         </div>
-
                         <span class="badge bg-success align-self-start mb-3">
                             Ai
                         </span>
-
                         <h3>
                             PreferaX
                         </h3>
@@ -375,43 +318,36 @@
                         <div class="mt-auto">
 
                             <div class="mb-3">
-
                                 <span class="tech-badge">
                                     Python
                                 </span>
-
                                 <span class="tech-badge">
                                     PyTorch
                                 </span>
-
                                 <span class="tech-badge">
                                     Docker
                                 </span>
-
                                 <span class="tech-badge">
-                                   Kubernetes
+                                    Kubernetes
                                 </span>
-
                                 <span class="tech-badge">
-                                   CI/CD Pipeline
+                                    CI/CD Pipeline
                                 </span>
-
                             </div>
-
                             <a href="https://drive.google.com/file/d/16uCvMr6e2bCymiK2_rO55eMVx6DsOJ_V/view?usp=sharing"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn btn-outline-success mb-2">
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn btn-outline-success mb-2">
 
     <i class="fas fa-external-link-alt me-2"></i>
-    View Information (Readme file)
+    Πληροφοριές (Readme file)
 
 </a>
 
 <a href="https://recommender-platform.onrender.com/"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn btn-outline-success">
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn btn-outline-success">
 
     <i class="fas fa-external-link-alt me-2"></i>
     View Application
@@ -419,33 +355,24 @@
 </a>
 
                         </div>
-
                     </div>
-
                 </div>
 
 
 
-                <!-- =================================================
-                     PROJECT 4 — MARKETING ANALYTICS
-                     ================================================= -->
+<!-- =============================== PROJECT 4 — MARKETING ANALYTICS ================================== -->
 
                 <div class="col-md-6 col-xl-4">
-
                     <div class="portfolio-card h-100 d-flex flex-column">
-
                         <div class="portfolio-icon">
                             <i class="fas fa-chart-line"></i>
                         </div>
-
                         <span class="badge bg-warning text-dark align-self-start mb-3">
-                            Data Science · Marketing
+                            Επιστήμη των Δεδομένων · Μάρκετινγκ
                         </span>
-
                         <h3>
-                            Marketing Analytics Dashboard
+                            Dashboard Οπτικοποίησης Δεδομένων Μάρκετινγκ
                         </h3>
-
                         <p>
                             Διαδραστικό dashboard για την εξερεύνηση
                             και ανάλυση δεδομένων marketing από αρχεία CSV,
@@ -454,48 +381,36 @@
                         </p>
 
                         <div class="mt-auto">
-
                             <div class="mb-3">
-
                                 <span class="tech-badge">
                                     Python
                                 </span>
-
                                 <span class="tech-badge">
                                     Pandas
                                 </span>
-
                                 <span class="tech-badge">
                                     Streamlit
                                 </span>
-
                                 <span class="tech-badge">
-                                    Analytics
+                                    Οπτικοποίηση Δεδομένων
                                 </span>
-
                             </div>
 
                             <a href="https://marketingdashboard-anastasiadis.streamlit.app/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-warning">
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-warning">
 
                                 <i class="fas fa-chart-bar me-2"></i>
                                 View Dashboard
-
                             </a>
-
                         </div>
-
                     </div>
-
                 </div>
 
 
 
-                <!-- =================================================
-                     PROJECT 5 — SALES EDA
-                     ================================================= -->
+<!-- ============================ PROJECT 5 — SALES EDA ===================================== -->
 
                 <div class="col-md-6 col-xl-4">
 
@@ -506,7 +421,7 @@
                         </div>
 
                         <span class="badge bg-info text-dark align-self-start mb-3">
-                            Data Science · EDA
+                            Επιστήμη των Δεδομένων · EDA
                         </span>
 
                         <h3>
@@ -533,7 +448,7 @@
                                 </span>
 
                                 <span class="tech-badge">
-                                    Data Visualization
+                                    Οπτικοποίηση Δεδομένων
                                 </span>
 
                                 <span class="tech-badge">
@@ -543,12 +458,12 @@
                             </div>
 
                             <a href="https://sales-eda-dashboard.streamlit.app/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-info">
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-info">
 
                                 <i class="fas fa-chart-area me-2"></i>
-                                View Dashboard
+                                Δείτε το Dashboard
 
                             </a>
 
@@ -560,20 +475,17 @@
 
 
 
-                <!-- =================================================
-                     PROJECT 6 — WEB DEVELOPMENT
-                     ================================================= -->
+<!-- ========================= PROJECT 6 — WEB DEVELOPMENT ======================== -->
 
                 <div class="col-md-6 col-xl-4">
 
                     <div class="portfolio-card h-100 d-flex flex-column">
-
                         <div class="portfolio-icon">
                             <i class="fas fa-code"></i>
                         </div>
 
                         <span class="badge bg-secondary align-self-start mb-3">
-                            Web Development · Coming Soon
+                            Web Development · Προσεχώς
                         </span>
 
                         <h3>
@@ -581,7 +493,7 @@
                         </h3>
 
                         <p>
-                            Concept εφαρμογής κοινωνικής δικτύωσης για
+                            Εφαρμογή κοινωνικής δικτύωσης για
                             developers, με έμφαση στη διασύνδεση χρηστών,
                             την ανταλλαγή γνώσης και τη δημιουργία ενός
                             σύγχρονου web περιβάλλοντος.
@@ -607,7 +519,7 @@
 
                             <span class="text-muted">
                                 <i class="fas fa-clock me-2"></i>
-                                Project in development
+                                Project Προσεχώς
                             </span>
 
                         </div>
@@ -617,10 +529,7 @@
                 </div>
 
 
-
-                <!-- =================================================
-                     PROJECT 7 — NLP / EDUCATION
-                     ================================================= -->
+<!-- ======================== PROJECT 7 — NLP / EDUCATION ========================= -->
 
                 <div class="col-md-6 col-xl-4">
 
@@ -631,17 +540,17 @@
                         </div>
 
                         <span class="badge bg-secondary align-self-start mb-3">
-                            NLP · Machine Learning · Coming Soon
+                            Επεξεργασία Φυσικής Γλώσσας · Μηχανική Μάθηση · Προσεχώς
                         </span>
 
                         <h3>
-                            Text Sentiment Classification
+                            Κατηγοριοποίηση Κειμενικών δεδομένων με βάση το συναίσθημα
                         </h3>
 
                         <p>
-                            Project Natural Language Processing για την
+                            Επεξεργασία Φυσικής Γλώσσας για την
                             ταξινόμηση κειμένων και κριτικών με βάση το
-                            συναίσθημα, με εφαρμογή τεχνικών Machine Learning.
+                            συναίσθημα, με εφαρμογή τεχνικών Μηχανικής Μάθησης.
                         </p>
 
                         <div class="mt-auto">
@@ -653,18 +562,18 @@
                                 </span>
 
                                 <span class="tech-badge">
-                                    NLP
+                                    Επεξεργασία Φυσικής Γλώσσσας
                                 </span>
 
                                 <span class="tech-badge">
-                                    Machine Learning
+                                    Μηχανική Μάθηση
                                 </span>
 
                             </div>
 
                             <span class="text-muted">
                                 <i class="fas fa-clock me-2"></i>
-                                Project in development
+                                Project Προσεχώς
                             </span>
 
                         </div>
@@ -682,9 +591,7 @@
 
 
 
-    <!-- =========================================================
-         FROM DATA TO APPLICATION
-         ========================================================= -->
+<!-- =========================== FROM DATA TO APPLICATION ===================================== -->
 
     <section class="portfolio-section">
 
@@ -693,15 +600,15 @@
             <div class="text-center mb-5">
 
                 <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
-                    My Approach
+                    Η Εκπαιδευτική μου Προσέγγιση
                 </span>
 
                 <h2 class="section-title">
-                    From Data to Application
+                    Απο τα Δεδομένα στην Εφαρμογή
                 </h2>
 
                 <p class="section-subtitle mx-auto">
-                    Τα projects μου ακολουθούν μια λογική που συνδέει
+                    Τα έργα μου ακολουθούν μια λογική που συνδέει
                     το πρόβλημα με τα δεδομένα, την ανάλυση και τελικά
                     την ανάπτυξη μιας πραγματικής εφαρμογής.
                 </p>
@@ -710,24 +617,16 @@
 
 
             <div class="row g-4 text-center">
-
-
                 <div class="col-6 col-md-4 col-lg-2">
-
                     <div class="portfolio-card h-100">
-
                         <div class="portfolio-icon mx-auto">
                             <i class="fas fa-lightbulb"></i>
                         </div>
-
-                        <h5>Problem</h5>
-
+                        <h5>Πρόβλημα</h5>
                         <p class="small">
                             Κατανόηση του προβλήματος
                         </p>
-
                     </div>
-
                 </div>
 
 
@@ -739,7 +638,7 @@
                             <i class="fas fa-database"></i>
                         </div>
 
-                        <h5>Data</h5>
+                        <h5>Δεδομένα</h5>
 
                         <p class="small">
                             Συλλογή και προετοιμασία δεδομένων
@@ -758,7 +657,7 @@
                             <i class="fas fa-chart-line"></i>
                         </div>
 
-                        <h5>Analysis</h5>
+                        <h5>Ανάλυση</h5>
 
                         <p class="small">
                             Εξερεύνηση και ανάλυση
@@ -777,10 +676,10 @@
                             <i class="fas fa-brain"></i>
                         </div>
 
-                        <h5>Model</h5>
+                        <h5>Μοντέλο</h5>
 
                         <p class="small">
-                            ML και AI μοντέλα
+                            Μοντέλα Μηχανική Μάθησης & Τεχνητής Νοημοσύνης 
                         </p>
 
                     </div>
@@ -796,7 +695,7 @@
                             <i class="fas fa-laptop-code"></i>
                         </div>
 
-                        <h5>Application</h5>
+                        <h5>Εφαρμογή</h5>
 
                         <p class="small">
                             Ανάπτυξη εφαρμογής
@@ -833,10 +732,7 @@
     </section>
 
 
-
-    <!-- =========================================================
-         TECHNOLOGY STACK
-         ========================================================= -->
+<!-- ========================== TECHNOLOGY STACK ================================== -->
 
     <section class="portfolio-section bg-light">
 
@@ -845,11 +741,11 @@
             <div class="text-center mb-5">
 
                 <span class="badge bg-dark rounded-pill px-3 py-2 mb-3">
-                    Technology
+                    Τεχνολογία & Εργαλεία
                 </span>
 
                 <h2 class="section-title">
-                    Technology Stack
+                    Τεχνολογική Στοίβα
                 </h2>
 
                 <p class="section-subtitle mx-auto">
@@ -869,7 +765,7 @@
 
                         <h4>
                             <i class="fab fa-python me-2"></i>
-                            Programming
+                            Προγραμματισμός
                         </h4>
 
                         <hr>
@@ -888,7 +784,7 @@
 
                         <h4>
                             <i class="fas fa-chart-bar me-2"></i>
-                            Data
+                            Δεδομένα
                         </h4>
 
                         <hr>
@@ -951,9 +847,7 @@
 
 
 
-    <!-- =========================================================
-         RESEARCH CONNECTION
-         ========================================================= -->
+<!-- =============================== RESEARCH CONNECTION ================================= -->
 
     <section class="portfolio-section">
 
@@ -962,18 +856,18 @@
             <div class="portfolio-cta-box text-center">
 
                 <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
-                    Research & Technology
+                    Έρευνα & Τεχνολογία
                 </span>
 
                 <h2 class="section-title">
-                    From Data to Intelligent Decisions
+                    Απο τα Δεδομένα στις Ευρετικές Αποφάσεις
                 </h2>
 
                 <p class="section-subtitle mx-auto">
 
                     Η ανάπτυξη εφαρμογών αποτελεί μέρος μιας ευρύτερης
                     προσέγγισης που συνδέει την Επιστήμη των Δεδομένων,
-                    την Τεχνητή Νοημοσύνη και το Marketing Analytics.
+                    την Τεχνητή Νοημοσύνη και το Άνάλυση Καταναλωτών.
 
                 </p>
 
@@ -981,7 +875,7 @@
                 <div class="my-4">
 
                     <span class="tech-badge">
-                        Data Science
+                        Επιστήμη των Δεδομένων
                     </span>
 
                     <span class="mx-2">
@@ -989,7 +883,7 @@
                     </span>
 
                     <span class="tech-badge">
-                        Marketing Analytics
+                        Ανάλυση Μάρκετινγκ
                     </span>
 
                     <span class="mx-2">
@@ -997,7 +891,7 @@
                     </span>
 
                     <span class="tech-badge">
-                        Consumer Analytics
+                        Ανάλυση Καταναλωτών
                     </span>
 
                     <span class="mx-2">
@@ -1005,7 +899,7 @@
                     </span>
 
                     <span class="tech-badge">
-                        Preference Modeling
+                        Μοντελοποίηση των Προτιμήσεων
                     </span>
 
                     <span class="mx-2">
@@ -1013,7 +907,7 @@
                     </span>
 
                     <span class="tech-badge">
-                        Decision Making
+                        Θεωρία Αποφάσεων
                     </span>
 
                 </div>
@@ -1029,10 +923,10 @@
 
 
                 <a href="contact.html"
-                   class="btn btn-primary btn-lg">
+                    class="btn btn-primary btn-lg">
 
                     <i class="fas fa-envelope me-2"></i>
-                    Let's Connect
+                    Επικοινωνία
 
                 </a>
 
@@ -1044,16 +938,14 @@
 
 
 
-    <!-- =========================================================
-         GITHUB CTA
-         ========================================================= -->
+<!-- ========================== GITHUB CTA =================================== -->
 
     <section class="portfolio-section bg-light">
 
         <div class="container text-center">
 
             <h2 class="section-title">
-                Explore More on GitHub
+                Δείτε τον κώδικα στο GitHub
             </h2>
 
             <p class="section-subtitle mx-auto mb-4">
@@ -1064,12 +956,12 @@
             </p>
 
             <a href="https://github.com/AnastasiadisXaris"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="btn btn-dark btn-lg">
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark btn-lg">
 
                 <i class="fab fa-github me-2"></i>
-                Visit My GitHub
+                Επισκεφθείτε το GitHub μου λογαριασμό
 
             </a>
 
@@ -1116,6 +1008,7 @@
             <button class="btn btn-info" type="submit">Εγγραφή</button>
         </div>
     </form>
+        <small class="d-block mt-2 text-white-50">Με την εγγραφή αποδέχεστε την <a class="text-info" href="privacy.html">Πολιτική Απορρήτου</a>.</small>
     <!-- Μήνυμα επιτυχίας ή αποτυχίας -->
     <div id="newsletter-message" class="mt-2"></div>
 </div>
@@ -1193,7 +1086,6 @@ document.getElementById("newsletter-form").addEventListener("submit", function(e
         });
         </script>
 
-    <script src="//code.tidio.co/0uq2bawueetlg6unxm8mk36hcbjzg55f.js" async></script>
-
+    <script src="consent.js" defer></script>
 </body>
 </html>
