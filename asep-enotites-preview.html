@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Προεπισκόπηση καταλόγου ενοτήτων προετοιμασίας για τον γραπτό διαγωνισμό ΑΣΕΠ.">
+    <title>Ενότητες προετοιμασίας ΑΣΕΠ | Προεπισκόπηση</title>
+    <link rel="icon" type="image/x-icon" href="./photos/Anastasiadis-logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --blue: #00bbf9;
+            --navy: #1e1e2f;
+            --ink: #f4f6fb;
+            --muted: #aeb8ca;
+            --panel: #292a40;
+            --line: rgba(255, 255, 255, .1);
+            --cyan: #00f5d4;
+            --purple: #9b5de5;
+            --green: #00d6a5;
+            --radius: 18px;
+            --shadow: 0 14px 36px rgba(7, 9, 20, .25);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            color: var(--ink);
+            line-height: 1.6;
+            background: #5e607f;
+        }
+        a { color: inherit; }
+        a:focus-visible { outline: 3px solid #ffbf47; outline-offset: 3px; }
+        .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+
+        .top { background: #171725; color: #fff; border-bottom: 1px solid var(--line); }
+        .top-inner {
+            min-height: 72px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        .brand { display: flex; align-items: center; gap: 11px; color: #fff; text-decoration: none; font-weight: 700; }
+        .brand img { width: 42px; height: 42px; object-fit: cover; border-radius: 8px; }
+        .brand small { display: block; font-size: .78rem; font-weight: 400; opacity: .88; }
+        .header-actions { display: flex; align-items: center; gap: 16px; }
+        .preview-label { color: var(--cyan); font-size: .86rem; font-weight: 650; }
+        .portfolio-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 12px;
+            border: 1px solid rgba(0, 245, 212, .4);
+            border-radius: 9px;
+            color: var(--cyan);
+            font-size: .86rem;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background .15s, border-color .15s;
+        }
+        .portfolio-link:hover { background: rgba(0, 245, 212, .1); border-color: var(--cyan); }
+
+        .hero { padding: 70px 0 60px; background: linear-gradient(135deg, #1e1e2f, #2b2b44); }
+        .hero-inner { display: grid; grid-template-columns: 1fr 250px; gap: 48px; align-items: center; }
+        .eyebrow {
+            display: inline-flex;
+            gap: 8px;
+            align-items: center;
+            color: var(--cyan);
+            font-size: .86rem;
+            font-weight: 750;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+        h1, h2, h3 { color: #fff; line-height: 1.2; }
+        h1 {
+            margin: 12px 0 16px;
+            font-size: clamp(2rem, 4vw, 3.25rem);
+            letter-spacing: -.035em;
+            background: linear-gradient(90deg, #fff, var(--cyan), var(--purple), var(--blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .lead { max-width: 680px; margin: 0; color: #d3d8e5; font-size: 1.13rem; }
+        .summary {
+            border: 1px solid rgba(0, 245, 212, .25);
+            border-radius: 22px;
+            background: rgba(255,255,255,.06);
+            padding: 24px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .summary-number { color: var(--cyan); font-size: 2.7rem; font-weight: 800; line-height: 1; }
+        .summary p { margin: 9px 0 0; color: #d3d8e5; font-size: .94rem; }
+        .progress { height: 7px; margin-top: 18px; overflow: hidden; border-radius: 99px; background: rgba(255,255,255,.13); }
+        .progress span { display: block; width: 100%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--cyan), var(--blue)); }
+
+        .catalog { padding: 54px 0 72px; }
+        .catalog-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 26px; }
+        .catalog-head h2 { margin: 7px 0 0; font-size: clamp(1.55rem, 3vw, 2rem); }
+        .catalog-head p { margin: 0; color: var(--muted); }
+        .catalog-note { margin: 0 0 22px; color: var(--muted); font-size: .87rem; }
+        .legend { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 22px; }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            border-radius: 999px;
+            padding: 6px 11px;
+            font-size: .78rem;
+            font-weight: 700;
+        }
+        .badge-open { background: rgba(0, 214, 165, .12); color: #69f2ce; }
+        .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+        .card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            padding: 22px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: var(--panel);
+            box-shadow: var(--shadow);
+            transition: transform .2s ease, border-color .2s ease;
+        }
+        .card:hover { transform: translateY(-4px); border-color: rgba(0, 245, 212, .4); }
+        .card-open { border-color: rgba(0, 214, 165, .4); }
+        .card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+        .number {
+            display: grid;
+            width: 38px;
+            height: 38px;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(0, 187, 249, .12);
+            color: var(--blue);
+            font-weight: 800;
+        }
+        .card h3 { margin: 17px 0 7px; font-size: 1.13rem; }
+        .card p { margin: 0; color: var(--muted); font-size: .91rem; }
+        .card-foot { display: flex; align-items: center; gap: 8px; padding-top: 15px; color: var(--muted); font-size: .82rem; }
+        .card-open .card-foot { color: var(--green); font-weight: 650; }
+        .pdf-actions { display: flex; gap: 9px; margin-top: auto; padding-top: 18px; }
+        .pdf-button {
+            display: inline-flex;
+            flex: 1;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            min-height: 39px;
+            padding: 8px 10px;
+            border: 1px solid rgba(0, 245, 212, .35);
+            border-radius: 9px;
+            color: var(--cyan);
+            font-size: .81rem;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            transition: background .15s, border-color .15s;
+        }
+        .pdf-button:hover:not(:disabled) { background: rgba(0, 245, 212, .1); border-color: var(--cyan); }
+        .pdf-button-download { border-color: rgba(155, 93, 229, .55); color: #caa6ff; }
+        .pdf-button-download:hover:not(:disabled) { background: rgba(155, 93, 229, .12); border-color: var(--purple); }
+        .pdf-button:disabled { opacity: .68; cursor: not-allowed; }
+
+        footer { padding: 20px; background: #171725; color: #cfd8e8; text-align: center; font-size: .86rem; }
+        footer a { color: #fff; }
+
+        @media (max-width: 850px) {
+            .hero-inner { grid-template-columns: 1fr 190px; gap: 24px; }
+            .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 600px) {
+            .wrap { width: min(100% - 30px, 480px); }
+            .top-inner { min-height: 64px; }
+            .preview-label { display: none; }
+            .hero { padding: 43px 0; }
+            .hero-inner { grid-template-columns: 1fr; }
+            .summary { display: grid; grid-template-columns: auto 1fr; column-gap: 15px; align-items: center; text-align: left; padding: 17px; }
+            .summary-number { grid-row: span 2; font-size: 2.2rem; }
+            .summary p { margin: 0; }
+            .progress { grid-column: 1 / -1; margin-top: 13px; }
+            .catalog { padding: 40px 0 52px; }
+            .catalog-head { display: block; }
+            .catalog-head p { margin-top: 8px; }
+            .grid { grid-template-columns: 1fr; gap: 12px; }
+            .card { min-height: 235px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition-duration: .01ms !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="top">
+        <div class="wrap top-inner">
+            <a class="brand" href="./index.html" aria-label="Portfolio Αναστασιάδη Θεοχάρη">
+                <img src="./photos/Anastasiadis_logo.png" alt="">
+                <span>Θεοχάρης Αναστασιάδης<small>Προετοιμασία γραπτού διαγωνισμού ΑΣΕΠ</small></span>
+            </a>
+            <div class="header-actions">
+                <span class="preview-label"><i class="fa-regular fa-eye" aria-hidden="true"></i> Προεπισκόπηση καταλόγου</span>
+                <a class="portfolio-link" href="./index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Portfolio</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <div>
+                    <span class="eyebrow"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Οργανωμένη προετοιμασία</span>
+                    <h1>Οι ενότητες σου,<br>σε ένα σημείο.</h1>
+                    <p class="lead">Μελέτησε δωρεάν και τις 11 ενότητες προετοιμασίας για τον γραπτό διαγωνισμό ΑΣΕΠ, με ερωτηματολόγια ανά θεματική ενότητα.</p>
+                </div>
+                <aside class="summary" aria-label="Και οι 11 ενότητες είναι ανοιχτές δωρεάν">
+                    <strong class="summary-number">11/11</strong>
+                    <p><strong>ενότητες ανοιχτές</strong><br>Όλο το υλικό διαθέσιμο δωρεάν</p>
+                    <div class="progress" role="img" aria-label="11 από τις 11 ενότητες"><span></span></div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="catalog" aria-labelledby="catalog-title">
+            <div class="wrap">
+                <div class="catalog-head">
+                    <div>
+                        <span class="eyebrow">Ο κατάλογος</span>
+                        <h2 id="catalog-title">11 ενότητες προετοιμασίας</h2>
+                    </div>
+                    <p>Όλες οι ενότητες είναι διαθέσιμες δωρεάν.</p>
+                </div>
+                <p class="catalog-note"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Άνοιξε τις σημειώσεις κάθε ενότητας τώρα. Τα κουμπιά λήψης PDF θα ενεργοποιηθούν όταν ανέβουν τα αντίστοιχα αρχεία.</p>
+                <div class="legend" aria-label="Υπόμνημα κατάστασης">
+                    <span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή δωρεάν</span>
+                </div>
+
+                <div class="grid">
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">01</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Συνταγματικό Δίκαιο</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Συνταγματικού Δικαίου">
+                <a class="pdf-button" href="./materials/asep/01.syntagmatiko_dikaio.html" target="_blank"  rel="noopener">
+                        <i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης
+                </a>
+                <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/01.syntagmatiko_dikaio.pdf"
+                    download="01.Συνταγματικό_Δίκαιο.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Συνταγματικού Δικαίου">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">02</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Διοικητικό Δίκαιο</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Διοικητικού Δικαίου">
+                            <a class="pdf-button" href="./materials/asep/02-dioikitiko-dikaio.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/02.dioikitiko_dikaio.pdf"
+                    download="02.dioikitiko-dikaio.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Συνταγματικού Δικαίου">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">03</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Ευρωπαϊκοί Θεσμοί</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Ευρωπαϊκών Θεσμών">
+                            <a class="pdf-button" href="./materials/asep/03-europaikoi-thesmoi.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/03.europaikoi_thesmoi.pdf"
+                    download="03.europaikoi_thesmoi.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Ευρωπαϊκών Θεσμών">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">04</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Οικονομικές Επιστήμες</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Οικονομικών Επιστημών">
+                            <a class="pdf-button" href="./materials/asep/04-oikonomikes-epistimes.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/04.oikonomikes_epistimes.pdf"
+                    download="04.oikonomikes_epistimes.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Οικονομικών Επιστημών">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">05</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Πληροφορική</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Πληροφορικής">
+                            <a class="pdf-button" href="./materials/asep/05-pliroforiki.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/05.pliroforiki.pdf"
+                    download="05.pliroforiki.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Πληροφορικής">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">06</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Σύγχρονη Ιστορία της Ελλάδας</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Σύγχρονης Ιστορίας της Ελλάδας">
+                            <a class="pdf-button" href="./materials/asep/06-syghroni-istoria-elladas.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/06.syghroni_istoria_elladas.pdf"
+                    download="06.syghroni_istoria_elladas.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Ιστορίας της Ελλάδας">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">07</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Υπαλληλικός Κώδικας</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Υπαλληλικού Κώδικα">
+                            <a class="pdf-button" href="./materials/asep/07-ypallilikos-kodikas.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/07.ypallilikos_kodikas.pdf"
+                    download="07.ypallilikos_kodikas.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Υπαλληλικού Κώδικα">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">08</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>GDPR</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό GDPR">
+                            <a class="pdf-button" href="./materials/asep/08-gdpr.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/08.gdpr.pdf"
+                    download="08.gdpr.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF GDPR">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">09</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Διοίκηση Επιχειρήσεων</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Διοίκησης Επιχειρήσεων">
+                            <a class="pdf-button" href="./materials/asep/09-dioikisi-epixeiriseon.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/09.dioikisi_epixeiriseon.pdf"
+                    download="09.dioikisi_epixeiriseon.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Διοίκησης Επιχειρήσεων">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">10</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Διοίκηση Ανθρώπινου Δυναμικού</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Διοίκησης Ανθρώπινου Δυναμικού">
+                            <a class="pdf-button" href="./materials/asep/10-dioikisi-anthropinou-dynamikou.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/10.dioikisi_anthropinou_dynamikou.pdf"
+                    download="10.dioikisi_anthropinou_dynamikou.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Διοίκησης Ανθρώπινου Δυναμικού">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                    <article class="card card-open">
+                        <div class="card-top"><span class="number">11</span><span class="badge badge-open"><i class="fa-solid fa-unlock" aria-hidden="true"></i> Ανοιχτή</span></div>
+                        <h3>Κώδικας Συμπεριφοράς</h3>
+                        <p>Ερωτηματολόγιο γνώσεων της ενότητας.</p>
+                        <div class="card-foot"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Διαθέσιμη δωρεάν</div>
+                        <div class="pdf-actions" aria-label="Υλικό Κώδικα Συμπεριφοράς">
+                            <a class="pdf-button" href="./materials/asep/11-kodikas-symperiforas.html" target="_blank" rel="noopener"><i class="fa-regular fa-eye" aria-hidden="true"></i> Άνοιγμα ύλης</a>
+                            <a class="pdf-button pdf-button-download"
+                    href="./materials/asep/11.kodikas_symperiforas.pdf"
+                    download="11.kodikas_symperiforas.pdf"
+                    title="Λήψη PDF"
+                    aria-label="Λήψη PDF Κώδικα Συμπεριφοράς">
+                    <i class="fa-solid fa-download"></i>
+                </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <a href="./index.html">Αναστασιάδης Θεοχάρης</a> · Προεπισκόπηση καταλόγου ενοτήτων
+    </footer>
+    <script src="consent.js" defer></script>
+</body>
+</html>
