@@ -2,7 +2,7 @@
 
 **Data Scientist | Machine Learning Engineer | AI Systems Builder**
 
-🔗 **Live Portfolio:** https://anastasiadis-portofolio.vercel.app/index.html
+🔗 **Live Portfolio:** https://anastasiadis.vercel.app/
 
 ---
 

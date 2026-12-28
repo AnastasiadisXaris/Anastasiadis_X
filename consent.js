@@ -25,9 +25,9 @@
           "“Accept all” turns everything on, “Reject all” keeps only the necessary ones, and " +
           "“Settings” lets you choose by category. You can change your choice at any time.",
     cookiePolicy: "Cookie Policy",
-    cookieUrl: "cookies-en.html",
+    cookieUrl: "cookies-en",
     privacyPolicy: "Privacy Policy",
-    privacyUrl: "privacy-en.html",
+    privacyUrl: "privacy-en",
     acceptAll: "Accept all",
     rejectAll: "Reject all",
     settings: "Settings",
@@ -47,9 +47,9 @@
           "(Google Analytics). Με «Αποδοχή όλων» ενεργοποιούνται όλα, με «Απόρριψη όλων» μόνο τα απαραίτητα, " +
           "και από τις «Ρυθμίσεις» επιλέγετε ανά κατηγορία. Μπορείτε να αλλάξετε την επιλογή σας οποιαδήποτε στιγμή.",
     cookiePolicy: "Πολιτική Cookies",
-    cookieUrl: "cookies.html",
+    cookieUrl: "cookies",
     privacyPolicy: "Πολιτική Απορρήτου",
-    privacyUrl: "privacy.html",
+    privacyUrl: "privacy",
     acceptAll: "Αποδοχή όλων",
     rejectAll: "Απόρριψη όλων",
     settings: "Ρυθμίσεις",
